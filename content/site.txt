@@ -3,6 +3,14 @@
 #  How to edit: change only the text AFTER the first colon on a line.
 #  Lines starting with # are notes and are ignored by the website.
 #  Save the file, refresh the website. That's it.
+#
+#  TODO MARKERS: start a value with  TODO:  to show it with a yellow
+#  "TODO" highlight on the site (for placeholders during development).
+#  Remove "TODO:" once the real value is in.
+#
+#  PLACEHOLDERS: {hours}, {hours_short}, {days}, {closed_days}, {address},
+#  {phone} and any other name from this file in {curly brackets} are
+#  filled in automatically, so you only change a value in one place.
 # =====================================================================
 
 # ---------- Look & feel ----------
@@ -10,13 +18,18 @@
 theme: glassdoor
 # show the colour-picker button (yes while choosing, no when going live)
 show_theme_picker: yes
+# show yellow TODO highlights and the TODO counter (yes during development)
+show_todo_markers: yes
 
 # ---------- Which sections appear, and in what order ----------
 # Remove a name to hide that section. Move names to reorder.
+# names you can use: hero, journey, conditions, doctor, services, devices, reviews, gallery, internship, faq, visit
 sections: hero, journey, conditions, doctor, services, devices, reviews, gallery, internship, faq, visit
 
 # ---------- Clinic details (used everywhere, incl. Google search data) ----------
 clinic_name: Anshin Rehab & Physiotherapy Clinic
+# full web address of the live site (used by Google and link previews)
+site_url: https://ashukatke.github.io/AnshinPhysioClinic/
 short_name: Anshin
 tagline: Commitment Towards Better Joint Care
 director: Dr. Mayuri A. Katke (PT)
@@ -33,10 +46,12 @@ pincode: 411045
 state: Maharashtra
 google_maps_link: https://share.google/NWxPF6ae3q9asOJ0t
 map_search: Anshin Rehab And Physiotherapy Clinic, Elite Transbay, Balewadi, Pune
-hours_morning: 8:00 AM – 1:00 PM
-hours_evening: 5:00 PM – 8:00 PM
-hours_days: Monday to Saturday
-hours_note: Sunday closed
+# ---------- Opening hours (one place: the site, Google data and FAQ all use these) ----------
+# open_hours: 24-hour times, start-end, separated by commas
+open_days: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday
+open_days_label: Monday to Saturday
+open_hours: 08:00-13:00, 17:00-20:00
+closed_days: Sunday
 instagram:
 facebook:
 google_review_link:
@@ -44,16 +59,18 @@ justdial_link:
 practo_link:
 
 # ---------- Top bar ----------
-topbar_text: Mon–Sat 8 AM – 1 PM and 5 PM – 8 PM. Sunday closed.
+topbar_text: Mon–Sat {hours}. {closed_days} closed.
 # shorter version shown on phones
-topbar_text_mobile: Mon–Sat 8–1 & 5–8. Sun closed.
+topbar_text_mobile: Mon–Sat {hours_short}. Sun closed.
 
 # ---------- Navigation labels ----------
 nav_conditions: What we treat
 nav_doctor: Our doctor
 nav_services: Services
+nav_devices: Equipment
 nav_reviews: Reviews
 nav_visit: Visit us
+nav_internship: Internships
 btn_call: Call
 btn_whatsapp: WhatsApp us
 btn_directions: Get directions
@@ -71,12 +88,12 @@ hero_point3: Home exercise plan you can actually follow
 hero_badge_text: Consultant Physiotherapist
 hero_image: images/hero.jpg
 hero_image_alt: Physiotherapist guiding a patient through a knee exercise at Anshin clinic
-# !! PLACEHOLDER NUMBERS below — replace with real figures before going live
-stat1_number: 12+
+# Placeholder numbers (TODO) — replace with real figures before going live
+stat1_number: TODO: 12+
 stat1_label: years in practice
-stat2_number: 4.9
+stat2_number: TODO: 4.9
 stat2_label: Google rating
-stat3_number: 5,000+
+stat3_number: TODO: 5,000+
 stat3_label: patients treated
 
 # ---------- Conditions ----------
@@ -92,7 +109,7 @@ doctor_degrees: BPTh, MPTh (Musculoskeletal), COMT, CIASTM, Certified MRT Practi
 doctor_registration: Reg. No. 2013/05/PT/002826
 doctor_image: images/doctor.jpg
 doctor_text: Dr. Mayuri started Anshin with a simple belief: pain should be understood before it is treated. Every patient gets a detailed assessment, a clear explanation of what is going on, and a plan that fits their work, sport and daily life.
-doctor_text2: She specialises in musculoskeletal and orthopaedic rehabilitation, with advanced training in manual therapy, instrument-assisted soft tissue mobilisation (IASTM) and MRT.
+doctor_text2: She specialises in musculoskeletal and orthopaedic rehabilitation, with advanced training in manual therapy and instrument-assisted soft tissue mobilisation (IASTM), and is a Certified MRT Practitioner.
 
 # ---------- Services ----------
 services_title: Services
@@ -109,9 +126,9 @@ journey_text: What happens from the first message to the day you no longer need 
 # ---------- Reviews ----------
 reviews_title: What patients say
 reviews_text: Real reviews from Google, Justdial and Practo.
-# !! PLACEHOLDER — copy the real rating and count from your Google profile
-reviews_rating: 4.9
-reviews_count: 150+
+# Placeholder (TODO) — copy the real rating and count from your Google profile
+reviews_rating: TODO: 4.9
+reviews_count: TODO: 150+
 reviews_more: Read all reviews on Google
 
 # ---------- Gallery ----------
@@ -144,3 +161,30 @@ form_privacy: Your details go straight to our WhatsApp. This website does not st
 # ---------- Footer ----------
 footer_text: Physiotherapy and rehabilitation clinic in Balewadi, Pune.
 footer_copyright: Anshin Rehab & Physiotherapy Clinic. All rights reserved.
+
+# ---------- Small labels used around the site ----------
+# {n}, {count}, {rating}, {source}, {platform} are filled in automatically.
+label_skip: Skip to content
+label_menu: Menu
+label_main_menu: Main menu
+label_quick_actions: Quick actions
+label_quick_whatsapp: WhatsApp
+label_quick_directions: Directions
+label_honeycomb: Conditions we treat
+label_timings: Timings
+label_closed: Closed
+label_find_online: Find us online
+label_show_all_services: Show all {n} services
+label_show_fewer_services: Show fewer services
+label_reviews_count: {count} reviews on Google
+label_rating: {rating} out of 5
+label_stars: {n} out of 5 stars
+label_review_source: on {source}
+label_see_reviews_on: See reviews on {platform}
+label_map: Map to {clinic_name}
+label_photo_todo: TODO: add photo
+label_theme_picker: Colour theme
+label_todo_counter: TODO items on this page
+label_form_name: Name
+label_form_problem: Problem
+label_form_time: Preferred time

@@ -6,7 +6,7 @@ title: Message or call us
 text: Tell us what's bothering you on WhatsApp or by phone. We'll book a time that suits you.
 ---
 title: Detailed assessment
-text: Posture, movement, strength and pain mapped in your first visit, around 45 minutes.
+text: Your first visit gives sufficient time to check your posture, movement, strength and pain.
 ---
 title: A plan you understand
 text: We explain the cause of your pain, the number of sessions you'll likely need, and why.

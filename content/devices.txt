@@ -18,7 +18,7 @@ text: Gentle decompression for disc and nerve-related neck and back pain.
 image:
 ---
 title: Class 4 Laser Therapy
-text: High-power laser that reaches deep tissue to reduce pain and inflammation and speed up healing.
+text: High-power laser therapy to help reduce pain and inflammation and support healing.
 image:
 ---
 title: Muscle stimulator
@@ -42,5 +42,9 @@ text: Cold therapy to calm pain and swelling after an injury or surgery.
 image:
 ---
 title: Exercise & balance equipment
-text: Static cycle, finger ladder, shoulder wheel, shoulder pulley, wand, resistance bands, Swiss balls, wobble boards and weights for guided rehab.
+text: Static cycle, resistance bands, Swiss balls, wobble boards and weights for strength and balance training.
+image:
+---
+title: Shoulder & hand rehab
+text: Finger ladder, shoulder wheel, shoulder pulley and wand to restore movement after injury or surgery.
 image:

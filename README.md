@@ -21,8 +21,11 @@ python -m http.server
 ```
 Then open http://localhost:8000.
 
+## Check the text files
+Run `python tools/check_content.py`. GitHub also runs this automatically after every change; see the **Actions** tab.
+
 ## Before going live
-- In `content/site.txt`, set `show_theme_picker: no` and choose the `theme`.
-- Replace the placeholder figures and sample reviews. They are marked in the text files.
-- Add real photos, listed in HOW-TO-EDIT.md.
-- Confirm the degree, which is printed as COMT on the glass door.
+- Replace every `TODO:` placeholder. The checker lists them, and the site shows a yellow TODO counter.
+- In `content/site.txt`, choose the `theme`, then set `show_theme_picker: no` and `show_todo_markers: no`.
+- Add the real photos listed in HOW-TO-EDIT.md.
+- If the site moves to its own domain, update `site_url` in `site.txt`, the four `https://` addresses in `index.html`, `robots.txt` and `sitemap.xml`.

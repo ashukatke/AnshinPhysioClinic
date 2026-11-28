@@ -2,7 +2,7 @@
 #  SERVICES — one block per service, blocks separated by a line: ---
 #  title: name of the service
 #  text:  one or two short sentences
-#  icon:  spine | knee | shoulder | hand | run | brain | cup | needle | home | woman | senior | posture | heart
+#  icon:  spine | knee | hand | run | brain | cup | home | woman | senior | heart
 #  To add a service: copy a block, paste it, change the words.
 #  To remove: delete the whole block (including its --- line).
 # =====================================================================
@@ -15,7 +15,7 @@ title: Spine care
 text: Slip disc, sciatica, cervical spondylosis and posture-related pain, without rushing to surgery.
 icon: spine
 ---
-title: Post-surgery rehabilitation
+title: Post-operative rehabilitation
 text: Knee and hip replacement, ACL reconstruction, fractures and spine surgery recovery.
 icon: run
 ---
@@ -24,7 +24,7 @@ text: Sprains, strains, tendon pain and return-to-sport training for runners, cr
 icon: run
 ---
 title: Manual therapy & MRT
-text: Joint mobilisation, soft tissue release and Myofascial Release Therapy for stubborn pain.
+text: Joint mobilisation and soft tissue release by a Certified MRT Practitioner, for stubborn pain.
 icon: hand
 ---
 title: Cupping therapy & IASTM

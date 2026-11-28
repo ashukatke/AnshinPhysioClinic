@@ -1,0 +1,2 @@
+/* Used only when JavaScript is switched off: hide the loading screen. */
+.splash { display: none; }

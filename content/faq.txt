@@ -1,13 +1,14 @@
 # =====================================================================
 #  FAQ — question (q) and answer (a), separated by ---
 #  These also show up in Google search results, so keep them useful.
+#  {address}, {hours}, {days} and {closed_days} are filled in from site.txt.
 # =====================================================================
 
 q: Do I need a doctor's referral to see a physiotherapist?
 a: No. You can book directly with us. If you have X-rays, MRI reports or a surgeon's notes, bring them along, as they help with the assessment.
 ---
 q: How many sessions will I need?
-a: It depends on the problem. Most common back, neck and knee problems improve noticeably in 6 to 10 sessions. You'll get a clear estimate after your first assessment.
+a: It depends on your problem and how long you have had it. After your first assessment, you'll get a clear estimate and the reason behind it.
 ---
 q: What should I wear for my session?
 a: Comfortable, loose clothing that lets us see and move the painful area, such as track pants and a T-shirt.
@@ -16,7 +17,7 @@ q: Do you offer home visits?
 a: Yes, for patients who cannot travel, in Balewadi, Baner, Mahalunge and nearby areas. Message us on WhatsApp to check availability.
 ---
 q: Where exactly is the clinic?
-a: 401, 4th Floor, Elite Transbay, opposite CM International School, Balewadi, Pune. Tap "Get directions" for Google Maps navigation.
+a: {address}. Tap "Get directions" for Google Maps navigation.
 ---
 q: What are your timings?
-a: Monday to Saturday, 8:00 AM to 1:00 PM and 5:00 PM to 8:00 PM. The clinic is closed on Sunday.
+a: {days}, {hours}. The clinic is closed on {closed_days}.

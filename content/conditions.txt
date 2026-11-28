@@ -13,7 +13,7 @@ group: Joints
 image: images/hex/knee.jpg
 items: Knee pain, Osteoarthritis, Frozen shoulder, Tennis elbow, Heel pain, Ankle sprain
 ---
-group: Post operated rehabilitation
+group: Post-operative rehabilitation
 image: images/hex/spine.jpg
 items: Knee replacement, Hip replacement, ACL reconstruction, Fracture rehab, Spine surgery
 ---

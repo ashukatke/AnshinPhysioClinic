@@ -4,23 +4,30 @@
 #  middle top, middle bottom, right top, right bottom.
 #  image: picture file (any size; it is cut into a hexagon automatically)
 #  label: short text shown on the hexagon
+#  goes_to: the "What we treat" group it jumps to (group name from conditions.txt)
 #  Delete all blocks to show the single hero_image from site.txt instead.
 # =====================================================================
 
 image: images/hex/neck.jpg
 label: Neck pain
+goes_to: Spine
 ---
 image: images/hex/wrist.jpg
 label: Wrist & hand
+goes_to: Joints
 ---
 image: images/hex/lower-back.jpg
 label: Lower back
+goes_to: Spine
 ---
 image: images/hex/knee.jpg
 label: Knee pain
+goes_to: Joints
 ---
 image: images/hex/ankle.jpg
 label: Ankle & foot
+goes_to: Sports
 ---
 image: images/hex/spine.jpg
 label: Spine care
+goes_to: Spine

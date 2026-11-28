@@ -4,20 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Security: only this site, Google Fonts and Google Maps may load content -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://www.google.com https://maps.google.com; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <!-- Security: only this site, Google Fonts and Google Maps may load content. No inline scripts or styles. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://www.google.com https://maps.google.com; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
-  <!-- Search & sharing (these few lines must stay here so WhatsApp/Google previews work) -->
+  <!-- Search & sharing. These lines must stay in this file so WhatsApp and Google previews work.
+       If the web address changes, update the four https:// addresses below and site_url in content/site.txt. -->
   <title>Anshin Rehab &amp; Physiotherapy Clinic | Physiotherapist in Balewadi, Pune</title>
-  <meta name="description" content="Physiotherapy clinic in Balewadi, Pune by Dr. Mayuri A. Katke (PT). Back, neck, knee and shoulder pain, sports injuries, post-surgery rehab. Opp. CM International School. Call or WhatsApp +91 86696 62533.">
-  <meta name="keywords" content="physiotherapist in Balewadi, physiotherapy clinic Balewadi Pune, physio near Baner, back pain treatment Balewadi, knee pain physiotherapy Pune, Dr Mayuri Katke">
+  <meta name="description" content="Physiotherapy clinic in Balewadi, Pune by Dr. Mayuri A. Katke (PT). Back, neck, knee and shoulder pain, sports injuries, post-operative rehabilitation. Opp. CM International School. Call or WhatsApp +91 86696 62533.">
+  <link rel="canonical" href="https://ashukatke.github.io/AnshinPhysioClinic/">
   <meta name="geo.region" content="IN-MH">
   <meta name="geo.placename" content="Balewadi, Pune">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Anshin Rehab & Physiotherapy Clinic, Balewadi">
+  <meta property="og:url" content="https://ashukatke.github.io/AnshinPhysioClinic/">
+  <meta property="og:title" content="Anshin Rehab &amp; Physiotherapy Clinic, Balewadi">
   <meta property="og:description" content="Commitment Towards Better Joint Care. Physiotherapy by Dr. Mayuri A. Katke (PT), Balewadi, Pune.">
-  <meta property="og:image" content="images/brand/logo-1200.png">
+  <meta property="og:image" content="https://ashukatke.github.io/AnshinPhysioClinic/images/brand/logo-1200.png">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#2B2C83">
   <link rel="icon" type="image/svg+xml" href="images/brand/logo-mark.svg">
   <link rel="icon" type="image/png" href="images/brand/favicon-64.png">
@@ -25,16 +28,25 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Jost:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&amp;family=Jost:wght@400;500;600&amp;display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <noscript><link rel="stylesheet" href="css/noscript.css"></noscript>
+
+  <!-- Website scripts, in order: icons, text files, page helpers, sections, layout, Google data, start -->
+  <script src="js/icons.js" defer></script>
+  <script src="js/content.js" defer></script>
+  <script src="js/dom.js" defer></script>
+  <script src="js/sections.js" defer></script>
+  <script src="js/layout.js" defer></script>
+  <script src="js/seo.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
 <body>
-  <!-- Loading screen: plus-sign logo shown until the page is ready -->
+  <!-- Loading screen with the plus-sign logo (first visit only) -->
   <div class="splash" id="splash" aria-hidden="true">
     <div><img src="images/brand/logo-mark.svg" alt="" width="96" height="98"><div class="bar"></div></div>
   </div>
-  <noscript><style>.splash{display:none}</style></noscript>
+
   <div id="app">
     <noscript>
       <h1>Anshin Rehab &amp; Physiotherapy Clinic</h1>
