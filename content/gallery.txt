@@ -1,0 +1,20 @@
+# =====================================================================
+#  GALLERY — photos of the clinic. Put photos in images/gallery/
+#  image:   file path
+#  caption: short description (also helps Google understand the photo)
+# =====================================================================
+
+image: images/gallery/reception.jpg
+caption: Reception at Anshin, Elite Transbay, Balewadi
+---
+image: images/gallery/treatment-room.jpg
+caption: Private treatment room
+---
+image: images/gallery/exercise-area.jpg
+caption: Exercise and rehab area
+---
+image: images/gallery/devices.jpg
+caption: Electrotherapy devices
+---
+image: images/gallery/session.jpg
+caption: One-to-one session with Dr. Mayuri

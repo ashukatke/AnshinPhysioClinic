@@ -1,0 +1,18 @@
+# =====================================================================
+#  RECOVERY JOURNEY — steps in order, separated by ---
+# =====================================================================
+
+title: Message or call us
+text: Tell us what's bothering you on WhatsApp or by phone. We'll book a time that suits you.
+---
+title: Detailed assessment
+text: Posture, movement, strength and pain mapped in your first visit, around 45 minutes.
+---
+title: A plan you understand
+text: We explain the cause of your pain, the number of sessions you'll likely need, and why.
+---
+title: Hands-on treatment
+text: Manual therapy, devices and guided exercise, adjusted at every session as you improve.
+---
+title: Back to your life
+text: A home programme to stay pain-free, so you don't keep coming back for the same problem.

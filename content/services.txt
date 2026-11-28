@@ -1,0 +1,48 @@
+# =====================================================================
+#  SERVICES — one block per service, blocks separated by a line: ---
+#  title: name of the service
+#  text:  one or two short sentences
+#  icon:  spine | knee | shoulder | hand | run | brain | cup | needle | home | woman | senior | posture | heart
+#  To add a service: copy a block, paste it, change the words.
+#  To remove: delete the whole block (including its --- line).
+# =====================================================================
+
+title: Orthopaedic physiotherapy
+text: Back, neck, knee, shoulder and joint pain treated with a hands-on, exercise-led plan.
+icon: knee
+---
+title: Spine care
+text: Slip disc, sciatica, cervical spondylosis and posture-related pain, without rushing to surgery.
+icon: spine
+---
+title: Post-surgery rehabilitation
+text: Knee and hip replacement, ACL reconstruction, fractures and spine surgery recovery.
+icon: run
+---
+title: Sports injury rehab
+text: Sprains, strains, tendon pain and return-to-sport training for runners, cricketers and gym-goers.
+icon: run
+---
+title: Manual therapy & MRT
+text: Joint mobilisation, soft tissue release and Myofascial Release Therapy for stubborn pain.
+icon: hand
+---
+title: Cupping therapy & IASTM
+text: Suction cupping and instrument-assisted release to loosen tight muscles and fascia for faster pain relief.
+icon: cup
+---
+title: Neuro rehabilitation
+text: Stroke, Parkinson's and nerve injuries. Balance, walking and daily-task training.
+icon: brain
+---
+title: Women's health
+text: Pregnancy and post-natal back pain, pelvic floor strengthening and diastasis recti.
+icon: woman
+---
+title: Senior care & fall prevention
+text: Arthritis, balance and strength programmes to keep elders active and independent.
+icon: senior
+---
+title: Home visit physiotherapy
+text: For patients who cannot travel to the clinic after surgery or due to difficulty in walking.
+icon: home

@@ -1,0 +1,46 @@
+# =====================================================================
+#  EQUIPMENT / DEVICES — one block per device, separated by ---
+#  title: device name
+#  text:  what it helps with (short)
+#  image: optional photo, e.g. images/devices/tens.jpg  (leave empty for an icon)
+# =====================================================================
+
+title: TENS & IFT
+text: Electrical stimulation for quick, drug-free pain relief.
+image:
+---
+title: Therapeutic ultrasound
+text: Deep heat to speed up healing of muscles, tendons and ligaments.
+image:
+---
+title: Cervical & lumbar traction
+text: Gentle decompression for disc and nerve-related neck and back pain.
+image:
+---
+title: Class 4 Laser Therapy
+text: High-power laser that reaches deep tissue to reduce pain and inflammation and speed up healing.
+image:
+---
+title: Muscle stimulator
+text: Re-activates weak muscles after surgery or nerve injury.
+image:
+---
+title: IASTM tools
+text: Instrument-assisted release for scar tissue and tight fascia.
+image:
+---
+title: Cupping therapy
+text: Suction cups that lift and release tight muscles and fascia, easing pain and stiffness.
+image:
+---
+title: Hot packs
+text: Moist heat to relax stiff muscles and ease long-standing pain before exercise.
+image:
+---
+title: Cryotherapy
+text: Cold therapy to calm pain and swelling after an injury or surgery.
+image:
+---
+title: Exercise & balance equipment
+text: Static cycle, finger ladder, shoulder wheel, shoulder pulley, wand, resistance bands, Swiss balls, wobble boards and weights for guided rehab.
+image:

@@ -1,0 +1,146 @@
+# =====================================================================
+#  ANSHIN — MAIN WEBSITE TEXT
+#  How to edit: change only the text AFTER the first colon on a line.
+#  Lines starting with # are notes and are ignored by the website.
+#  Save the file, refresh the website. That's it.
+# =====================================================================
+
+# ---------- Look & feel ----------
+# theme options: glassdoor  |  indigo  |  clinical  |  saffron
+theme: glassdoor
+# show the colour-picker button (yes while choosing, no when going live)
+show_theme_picker: yes
+
+# ---------- Which sections appear, and in what order ----------
+# Remove a name to hide that section. Move names to reorder.
+sections: hero, journey, conditions, doctor, services, devices, reviews, gallery, internship, faq, visit
+
+# ---------- Clinic details (used everywhere, incl. Google search data) ----------
+clinic_name: Anshin Rehab & Physiotherapy Clinic
+short_name: Anshin
+tagline: Commitment Towards Better Joint Care
+director: Dr. Mayuri A. Katke (PT)
+marathi_logo: images/brand/logo-marathi.svg
+phone_display: +91 86696 62533
+phone: +918669662533
+whatsapp: 918669662533
+email:
+address_line1: 401, 4th Floor, Elite Transbay
+address_line2: Opp. CM International School
+locality: Balewadi
+city: Pune
+pincode: 411045
+state: Maharashtra
+google_maps_link: https://share.google/NWxPF6ae3q9asOJ0t
+map_search: Anshin Rehab And Physiotherapy Clinic, Elite Transbay, Balewadi, Pune
+hours_morning: 8:00 AM – 1:00 PM
+hours_evening: 5:00 PM – 8:00 PM
+hours_days: Monday to Saturday
+hours_note: Sunday closed
+instagram:
+facebook:
+google_review_link:
+justdial_link:
+practo_link:
+
+# ---------- Top bar ----------
+topbar_text: Mon–Sat 8 AM – 1 PM and 5 PM – 8 PM. Sunday closed.
+# shorter version shown on phones
+topbar_text_mobile: Mon–Sat 8–1 & 5–8. Sun closed.
+
+# ---------- Navigation labels ----------
+nav_conditions: What we treat
+nav_doctor: Our doctor
+nav_services: Services
+nav_reviews: Reviews
+nav_visit: Visit us
+btn_call: Call
+btn_whatsapp: WhatsApp us
+btn_directions: Get directions
+btn_book: Book on WhatsApp
+
+# ---------- WhatsApp pre-filled message ----------
+whatsapp_message: Hello Anshin Clinic, I would like to book a physiotherapy appointment.
+
+# ---------- Hero (first screen) ----------
+hero_title: Physiotherapy in Balewadi that gets you moving again
+hero_text: Back, neck, knee or shoulder pain, sports injuries and rehab after surgery. You get a one-to-one assessment and a plan built around your body, from Dr. Mayuri A. Katke and the Anshin team.
+hero_point1: One-to-one sessions, not crowded batches
+hero_point2: Manual therapy, cupping therapy, IASTM and modern devices
+hero_point3: Home exercise plan you can actually follow
+hero_badge_text: Consultant Physiotherapist
+hero_image: images/hero.jpg
+hero_image_alt: Physiotherapist guiding a patient through a knee exercise at Anshin clinic
+# !! PLACEHOLDER NUMBERS below — replace with real figures before going live
+stat1_number: 12+
+stat1_label: years in practice
+stat2_number: 4.9
+stat2_label: Google rating
+stat3_number: 5,000+
+stat3_label: patients treated
+
+# ---------- Conditions ----------
+conditions_title: What we treat
+conditions_text: Not sure if physiotherapy can help? Send us your problem on WhatsApp and we'll tell you honestly.
+
+# ---------- Doctor ----------
+doctor_title: Meet your physiotherapist
+doctor_name: Dr. Mayuri A. Katke (PT)
+doctor_role: Consultant Physiotherapist and Director, Anshin Rehab & Physiotherapy Clinic
+# Degrees as printed on the clinic glass door (COMT). The clinic details note said COMP — please confirm.
+doctor_degrees: BPTh, MPTh (Musculoskeletal), COMT, CIASTM, Certified MRT Practitioner
+doctor_registration: Reg. No. 2013/05/PT/002826
+doctor_image: images/doctor.jpg
+doctor_text: Dr. Mayuri started Anshin with a simple belief: pain should be understood before it is treated. Every patient gets a detailed assessment, a clear explanation of what is going on, and a plan that fits their work, sport and daily life.
+doctor_text2: She specialises in musculoskeletal and orthopaedic rehabilitation, with advanced training in manual therapy, instrument-assisted soft tissue mobilisation (IASTM) and MRT.
+
+# ---------- Services ----------
+services_title: Services
+services_text: Every plan starts with an assessment. These are the tools we use to get you better.
+
+# ---------- Devices ----------
+devices_title: Equipment at the clinic
+devices_text: Modern, well-maintained devices, always used alongside hands-on care.
+
+# ---------- Journey ----------
+journey_title: Your recovery, step by step
+journey_text: What happens from the first message to the day you no longer need us.
+
+# ---------- Reviews ----------
+reviews_title: What patients say
+reviews_text: Real reviews from Google, Justdial and Practo.
+# !! PLACEHOLDER — copy the real rating and count from your Google profile
+reviews_rating: 4.9
+reviews_count: 150+
+reviews_more: Read all reviews on Google
+
+# ---------- Gallery ----------
+gallery_title: Inside the clinic
+
+# ---------- Internship ----------
+internship_title: Physiotherapy internships
+internship_text: BPTh and MPTh students can train with us on real cases: assessment, manual therapy, exercise prescription and patient communication. Limited seats each batch.
+internship_button: Apply on WhatsApp
+internship_message: Hello, I am a physiotherapy student and would like to apply for an internship at Anshin.
+
+# ---------- FAQ ----------
+faq_title: Questions people ask
+
+# ---------- Visit / location ----------
+visit_title: Visit the clinic
+visit_text: Easy to find, opposite CM International School in Balewadi.
+areas_title: Patients come to us from
+areas: Balewadi, Baner, Balewadi High Street, Mahalunge, Pashan, Aundh, Sus, Wakad, Pimple Nilakh, Hinjewadi
+
+# ---------- Appointment form (sends via WhatsApp, nothing is stored) ----------
+form_title: Request an appointment
+form_name: Your name
+form_problem: What's troubling you?
+form_time: Preferred time
+form_time_options: Morning, Evening
+form_button: Send on WhatsApp
+form_privacy: Your details go straight to our WhatsApp. This website does not store them.
+
+# ---------- Footer ----------
+footer_text: Physiotherapy and rehabilitation clinic in Balewadi, Pune.
+footer_copyright: Anshin Rehab & Physiotherapy Clinic. All rights reserved.

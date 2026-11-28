@@ -1,0 +1,26 @@
+# =====================================================================
+#  HEXAGON PICTURES on the first screen (like the clinic glass door)
+#  Up to 6 blocks, separated by ---. Order: left column top, left bottom,
+#  middle top, middle bottom, right top, right bottom.
+#  image: picture file (any size; it is cut into a hexagon automatically)
+#  label: short text shown on the hexagon
+#  Delete all blocks to show the single hero_image from site.txt instead.
+# =====================================================================
+
+image: images/hex/neck.jpg
+label: Neck pain
+---
+image: images/hex/wrist.jpg
+label: Wrist & hand
+---
+image: images/hex/lower-back.jpg
+label: Lower back
+---
+image: images/hex/knee.jpg
+label: Knee pain
+---
+image: images/hex/ankle.jpg
+label: Ankle & foot
+---
+image: images/hex/spine.jpg
+label: Spine care

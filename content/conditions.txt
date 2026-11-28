@@ -1,0 +1,30 @@
+# =====================================================================
+#  CONDITIONS — grouped by body area. Blocks separated by ---
+#  group: name of the group
+#  items: conditions separated by commas
+#  image: optional small hexagon picture beside the group name
+# =====================================================================
+
+group: Spine
+image: images/hex/lower-back.jpg
+items: Lower back pain, Neck pain, Slip disc, Sciatica, Cervical spondylosis, Postural pain
+---
+group: Joints
+image: images/hex/knee.jpg
+items: Knee pain, Osteoarthritis, Frozen shoulder, Tennis elbow, Heel pain, Ankle sprain
+---
+group: Post operated rehabilitation
+image: images/hex/spine.jpg
+items: Knee replacement, Hip replacement, ACL reconstruction, Fracture rehab, Spine surgery
+---
+group: Nerves & brain
+image: images/hex/neck.jpg
+items: Stroke rehab, Bell's palsy, Parkinson's, Nerve injury, Balance problems
+---
+group: Sports
+image: images/hex/ankle.jpg
+items: Muscle strain, Ligament injury, Shin splints, Runner's knee, Rotator cuff injury
+---
+group: Women & seniors
+image: images/hex/wrist.jpg
+items: Pregnancy back pain, Post-natal care, Pelvic floor weakness, Osteoporosis, Fall prevention

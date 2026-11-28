@@ -1,0 +1,27 @@
+# =====================================================================
+#  REVIEWS — copy real reviews from Google / Justdial / Practo here.
+#  name:   reviewer name as shown publicly (first name + initial is fine)
+#  source: Google | Justdial | Practo
+#  stars:  1 to 5
+#  text:   the review (keep it short; trim long ones)
+#
+#  !! The three below are SAMPLE text for the design. Replace them
+#     with real reviews before the website goes live.
+#  Only use reviews that are already public. Never add patient
+#  phone numbers or medical details that are not in the public review.
+# =====================================================================
+
+name: Sample reviewer
+source: Google
+stars: 5
+text: Sample review — replace with a real Google review. Describe the problem, how the treatment went and the result.
+---
+name: Sample reviewer
+source: Practo
+stars: 5
+text: Sample review — replace with a real Practo review.
+---
+name: Sample reviewer
+source: Justdial
+stars: 5
+text: Sample review — replace with a real Justdial review.
