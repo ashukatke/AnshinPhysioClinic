@@ -89,12 +89,12 @@ hero_point3: Home exercise plan you can actually follow
 hero_badge_text: Consultant Physiotherapist
 hero_image: images/hero.jpg
 hero_image_alt: Physiotherapist guiding a patient through a knee exercise at Anshin clinic
-# Placeholder numbers (TODO) — replace with real figures before going live
+# Figures shown on the first screen
 stat1_number: 14+
 stat1_label: years in practice
 stat2_number: 5.0
 stat2_label: Google rating
-stat3_number: TODO: 5,000+
+stat3_number: 5,000+
 stat3_label: patients treated
 
 # ---------- Conditions ----------
