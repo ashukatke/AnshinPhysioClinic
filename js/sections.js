@@ -22,7 +22,7 @@
             var target = x.goes_to ? "#cond-" + A.slug(x.goes_to) : "#conditions";
             return h("li", { class: "hex-cell hex-" + i },
               h("a", { class: "hex", href: target },
-                A.img(x.image, x.label, x.label, { eager: true, priority: i === 0 }),
+                A.img(x.image, "", x.label, { eager: true, priority: i === 0 }), // the label below already names it
                 x.label ? h("span", { class: "hex-label", text: x.label }) : null));
           }))
         : h("div", { class: "hero-photo" }, A.img(C.hero_image, C.hero_image_alt, C.hero_image_alt, { eager: true, priority: true }));
@@ -285,7 +285,7 @@
           h("div", { class: "visit" },
             h("div", { class: "map" }, h("iframe", {
               src: "https://www.google.com/maps?q=" + encodeURIComponent(C.map_search || A.fullAddress()) + "&output=embed",
-              title: T("label_map"), loading: "lazy", referrerpolicy: "no-referrer-when-downgrade" })),
+              title: T("label_map"), loading: "lazy", referrerpolicy: "strict-origin-when-cross-origin" })),
             h("div", { class: "info" },
               h("div", null, h("h3", { text: T("clinic_name") }),
                 h("address", null, T("address_line1"), h("br"), T("address_line2"), h("br"), T("locality") + ", " + T("city") + " " + T("pincode"))),

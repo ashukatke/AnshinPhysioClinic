@@ -17,6 +17,19 @@
     if (A.isTodo(v) && A.markTodos) el.classList.add("todo");
   }
 
+  /* Links and image addresses: only web links (https/http), phone,
+     email, WhatsApp-style links and the site's own files are allowed.
+     Anything else (for example "javascript:") is dropped, so a pasted
+     address can never run code. */
+  var URL_ATTRS = { href: 1, src: 1, action: 1, formaction: 1 };
+  A.safeUrl = function (v) {
+    var u = A.plain(v).trim();
+    if (!u) return "";
+    var scheme = /^([a-z][a-z0-9+.-]*):/i.exec(u.replace(/[\u0000-\u0020]/g, ""));
+    if (!scheme) return u; // relative: images/..., #section, ./page
+    return /^(https?|tel|mailto|data)$/i.test(scheme[1]) && (scheme[1].toLowerCase() !== "data" || /^data:image\/(png|jpe?g|gif|webp);/i.test(u)) ? u : "";
+  };
+
   /* h("tag", {attributes}, children...)
      special attributes: class, text (plain text, TODO-aware), on<event> */
   A.h = function (tag, attrs) {
@@ -27,6 +40,7 @@
       if (k === "class") el.className = v;
       else if (k === "text") setText(el, v);
       else if (k.slice(0, 2) === "on") el.addEventListener(k.slice(2), v);
+      else if (URL_ATTRS[k]) { var u = A.safeUrl(v); if (u) el.setAttribute(k, u); }
       else el.setAttribute(k, A.plain(v));
     });
     for (var i = 2; i < arguments.length; i++) append(el, arguments[i]);

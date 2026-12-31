@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- Security: only this site, Google Fonts and Google Maps may load content. No inline scripts or styles. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://www.google.com https://maps.google.com; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; frame-src https://www.google.com https://maps.google.com; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <!-- Search & sharing. These lines must stay in this file so WhatsApp and Google previews work.
@@ -26,17 +26,16 @@
   <link rel="icon" type="image/png" href="images/brand/favicon-64.png">
   <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&amp;family=Jost:wght@400;500;600&amp;display=swap">
-  <link rel="stylesheet" href="css/style.css?v=1be0eff2">
+  <link rel="preload" href="fonts/hind-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css?v=410f8d57">
+  <link rel="stylesheet" href="css/style.css?v=8b55c4f5">
   <noscript><link rel="stylesheet" href="css/noscript.css?v=b9f610ae"></noscript>
 
   <!-- Website scripts, in order: icons, text files, page helpers, sections, layout, Google data, start -->
   <script src="js/icons.js?v=cfacbc8c" defer></script>
   <script src="js/content.js?v=1fa3871f" defer></script>
-  <script src="js/dom.js?v=b73a98da" defer></script>
-  <script src="js/sections.js?v=26e2ee6c" defer></script>
+  <script src="js/dom.js?v=dfe40c9a" defer></script>
+  <script src="js/sections.js?v=975e6479" defer></script>
   <script src="js/layout.js?v=4d959a21" defer></script>
   <script src="js/seo.js?v=2833ad40" defer></script>
   <script src="js/app.js?v=a8df9f77" defer></script>

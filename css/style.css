@@ -34,8 +34,8 @@
   --wa-green: #107C41;      /* WhatsApp buttons, 5.3:1 contrast with white */
   --star: #C77700;          /* rating stars, readable on white */
 
-  --font-head: "Jost", "Hind", "Century Gothic", "Futura", sans-serif; /* Hind covers Marathi and Hindi */
-  --font-body: "Hind", "Segoe UI", system-ui, sans-serif;
+  --font-head: "Anshin Digits", "Jost", "Hind", "Century Gothic", "Futura", sans-serif; /* Hind covers Marathi and Hindi */
+  --font-body: "Anshin Digits", "Hind", "Segoe UI", system-ui, sans-serif;
 
   --wrap: 1180px;
   --gutter: clamp(1.1rem, 4vw, 2.5rem);
