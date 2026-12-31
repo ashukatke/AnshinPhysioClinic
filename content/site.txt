@@ -86,7 +86,7 @@ hero_text: Back, neck, knee or shoulder pain, sports injuries and rehab after su
 hero_point1: One-to-one sessions, not crowded batches
 hero_point2: Manual therapy, cupping therapy, IASTM and modern devices
 hero_point3: Home exercise plan you can actually follow
-hero_badge_text: Consultant Physiotherapist
+hero_badge_text: Founder & Senior Consultant Physiotherapist
 hero_image: images/hero.jpg
 hero_image_alt: Physiotherapist guiding a patient through a knee exercise at Anshin clinic
 # Figures shown on the first screen
@@ -104,13 +104,20 @@ conditions_text: Not sure if physiotherapy can help? Send us your problem on Wha
 # ---------- Doctor ----------
 doctor_title: Meet your physiotherapist
 doctor_name: Dr. Mayuri A. Katke (PT)
-doctor_role: Consultant Physiotherapist and Director, Anshin Rehab & Physiotherapy Clinic
-# Degrees as printed on the clinic glass door (COMT). The clinic details note said COMP — please confirm.
-doctor_degrees: BPTh, MPTh (Musculoskeletal), COMT, CIASTM, Certified MRT Practitioner
+doctor_role: Founder & Senior Consultant Orthopaedic Physiotherapist, Anshin Rehab & Physiotherapy Clinic
+# Qualifications, shown as small labels (separate with commas)
+doctor_degrees: B.P.Th. (2010), M.P.Th. in Musculoskeletal Sciences (2013), Orthopaedic Manual Therapy, IASTM, Laser Therapy, Matrix Rhythm Therapy
 doctor_registration: Reg. No. 2013/05/PT/002826
 doctor_image: images/doctor.jpg
-doctor_text: Dr. Mayuri started Anshin with a simple belief: pain should be understood before it is treated. Every patient gets a detailed assessment, a clear explanation of what is going on, and a plan that fits their work, sport and daily life.
-doctor_text2: She specialises in musculoskeletal and orthopaedic rehabilitation, with advanced training in manual therapy and instrument-assisted soft tissue mobilisation (IASTM), and is a Certified MRT Practitioner.
+# Profile paragraphs: doctor_text, doctor_text2 … doctor_text6 (leave out any you don't need)
+doctor_text: Dr. Mayuri Katke (PT) is an experienced Orthopaedic Physiotherapist and the founder of Anshin Rehab & Physiotherapy Clinic, Pune, established in February 2023. With a strong academic background in orthopaedic physiotherapy and a passion for helping people regain their mobility, strength and confidence, she is committed to personalised, evidence-based physiotherapy care.
+doctor_text2: She holds a Bachelor of Physiotherapy (B.P.Th., 2010) and a Master of Physiotherapy (M.P.Th.) in Musculoskeletal Sciences (2013), with specialised certifications in Orthopaedic Manual Therapy, Instrument-Assisted Soft Tissue Mobilisation (IASTM), Laser Therapy and Matrix Rhythm Therapy.
+doctor_text3: Her clinical expertise covers the assessment and management of musculoskeletal and orthopaedic conditions, including back and neck pain, shoulder pain, cervical and lumbar spine disorders, sports injuries, joint pain, post-operative rehabilitation, arthritis and mobility problems.
+doctor_text4: Dr. Mayuri believes that successful rehabilitation goes beyond temporary pain relief. Her treatment focuses on finding the root cause of the problem, restoring functional movement, improving strength and preventing recurrence, through individualised treatment plans and guided therapeutic exercise.
+doctor_text5: At Anshin, she emphasises one-to-one patient attention, ethical clinical practice, and advanced physiotherapy techniques with modern rehabilitation equipment.
+# Shown as a highlighted quote at the end of the profile
+doctor_vision_label: Her vision
+doctor_vision: To help every individual move better, live pain-free and return to the activities they love with confidence.
 
 # ---------- Services ----------
 services_title: Services

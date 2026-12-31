@@ -89,8 +89,11 @@
             h("p", { class: "doctor-name", text: T("doctor_name") }),
             h("p", { class: "doctor-role", text: T("doctor_role") }),
             h("ul", { class: "creds" }, A.list(C.doctor_degrees).map(function (d) { return h("li", { text: d }); })),
-            h("p", { text: T("doctor_text") }),
-            C.doctor_text2 ? h("p", { text: T("doctor_text2") }) : null,
+            ["doctor_text", "doctor_text2", "doctor_text3", "doctor_text4", "doctor_text5", "doctor_text6"]
+              .filter(function (k) { return C[k]; }).map(function (k) { return h("p", { text: T(k) }); }),
+            C.doctor_vision ? h("figure", { class: "vision" },
+              h("figcaption", { text: T("doctor_vision_label") }),
+              h("blockquote", { text: T("doctor_vision") })) : null,
             h("p", { class: "reg", text: T("doctor_registration") }))));
     },
 

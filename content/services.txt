@@ -23,8 +23,8 @@ title: Sports injury rehab
 text: Sprains, strains, tendon pain and return-to-sport training for runners, cricketers and gym-goers.
 icon: run
 ---
-title: Manual therapy & MRT
-text: Joint mobilisation and soft tissue release by a Certified MRT Practitioner, for stubborn pain.
+title: Manual therapy
+text: Joint mobilisation and soft tissue release to ease stubborn pain and stiffness.
 icon: hand
 ---
 title: Cupping therapy & IASTM
