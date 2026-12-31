@@ -34,6 +34,8 @@ short_name: Anshin
 tagline: Commitment Towards Better Joint Care
 director: Dr. Mayuri A. Katke (PT)
 marathi_logo: images/brand/logo-marathi.svg
+# The ANSHIN name (spine as the "i") shown above the honeycomb. Leave empty to hide it.
+hero_wordmark: images/brand/wordmark.svg
 phone_display: +91 86696 62533
 phone: +918669662533
 whatsapp: 918669662533

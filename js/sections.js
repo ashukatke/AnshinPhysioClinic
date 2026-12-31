@@ -42,6 +42,7 @@
               return C["stat" + n + "_number"] ? h("div", null, h("b", { text: T("stat" + n + "_number") }), h("span", { text: T("stat" + n + "_label") })) : null;
             }))),
           h("div", { class: "hero-visual" },
+            C.hero_wordmark ? h("img", { class: "hero-wordmark", src: C.hero_wordmark, alt: "Anshin", width: "1508", height: "569" }) : null,
             visual,
             h("div", { class: "hero-badge" },
               h("img", { src: "images/brand/logo-mark.svg", alt: "", width: "42", height: "43" }),
