@@ -115,6 +115,12 @@ The site is built mobile-first and tested at 360, 390, 414 and 768 px widths.
 - A bar with Call, WhatsApp and Directions stays at the bottom of the screen.
 - `topbar_text_mobile` in `site.txt` is the short timings line shown at the top.
 
+## Visitors always see the latest version
+
+- **Text files (`content/`)**: the site re-checks them on every visit, so edits show straight away. Nothing to do.
+- **Style and script files (`css/`, `js/`)**: after changing any of them, run `python tools/stamp_version.py`. It gives each file a new stamp in `index.html` (like `style.css?v=3fa9c21b`), so every visitor's browser fetches the new file instead of an old saved copy. If you forget, the check on GitHub fails and tells you to run it.
+- **Photos**: when replacing a photo, give the new file a new name (for example `reception-2.jpg`) and update the text file. Browsers may keep a photo with the same name for a while.
+
 ## For developers: how the code is organised
 
 | File | Job |

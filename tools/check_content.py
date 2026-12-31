@@ -190,6 +190,18 @@ if fees_path.exists():
 
 todos[:] = sorted(set(todos))
 
+# ---------- version stamps on css/ and js/ (see tools/stamp_version.py) ----------
+sys.path.insert(0, str(ROOT / "tools"))
+try:
+    import stamp_version
+    _old, _new, _files = stamp_version.stamped_index()
+    if _old != _new:
+        errors.append("index.html: version stamps for css/ or js/ are out of date; "
+                      "run: python tools/stamp_version.py (otherwise visitors may keep seeing the old look)")
+except FileNotFoundError as e:
+    errors.append(f"index.html: a file it loads is missing ({e.filename})")
+
+
 # ---------- report ----------
 print("Anshin content check")
 print("=" * 40)
