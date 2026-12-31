@@ -155,7 +155,7 @@ faq_title: Questions people ask
 visit_title: Visit the clinic
 visit_text: Easy to find, opposite CM International School in Balewadi.
 areas_title: Patients come to us from
-areas: Balewadi, Baner, Balewadi High Street, Mahalunge, Pashan, Aundh, Sus, Wakad, Pimple Nilakh, Hinjewadi
+areas: Balewadi, Baner, Balewadi High Street, Mahalunge, Pashan, Aundh, Sus, Wakad, Pimple Nilakh, Pimple Saudagar, Hinjewadi
 
 # ---------- Appointment form (sends via WhatsApp, nothing is stored) ----------
 form_title: Request an appointment
