@@ -441,6 +441,8 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
 .fee-table tbody th { padding-right: 1rem; }
 .fee-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .fee-table tbody .num { font: 600 1.05rem var(--font-head); color: var(--indigo); }
+.fee-session-note { margin: 0 0 1.4rem; padding: 1rem 1.2rem; border-left: 4px solid var(--saffron); background: var(--band); border-radius: 0 var(--r-md) var(--r-md) 0; color: var(--text); font-size: 1rem; max-width: 78ch; }
+.section.band .fee-session-note { background: #fff; }
 .fee-foot { display: grid; gap: .3rem; color: var(--muted); font-size: .97rem; border-top: 1px solid var(--line); padding-top: 1rem; }
 .fee-updated { font-size: .9rem; }
 

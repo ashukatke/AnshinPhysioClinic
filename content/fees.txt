@@ -41,6 +41,10 @@ col_service_hi: सेवा
 col_rate_en: Rate
 col_rate_mr: दर
 col_rate_hi: दर
+# Formal note on the total charge per session (shown as a highlighted box under the tables)
+session_note_en: Note: The total charge per session depends on the patient's medical condition and the treatment advised, and generally ranges from ₹800 to ₹1,500. The rates for individual services are as listed above.
+session_note_mr: टीप: प्रति सत्र एकूण शुल्क रुग्णाची वैद्यकीय स्थिती व सुचवलेल्या उपचारांवर अवलंबून असते आणि साधारणपणे ₹800 ते ₹1,500 दरम्यान असते. प्रत्येक सेवेचे दर वर नमूद केल्याप्रमाणे आहेत.
+session_note_hi: नोट: प्रति सत्र कुल शुल्क मरीज़ की चिकित्सकीय स्थिति और सुझाए गए उपचार पर निर्भर करता है और सामान्यतः ₹800 से ₹1,500 के बीच होता है। प्रत्येक सेवा की दरें ऊपर दी गई सूची के अनुसार हैं।
 note_en: Please ask us about the total cost before your treatment starts.
 note_mr: उपचार सुरू होण्यापूर्वी एकूण खर्चाबद्दल कृपया आम्हाला विचारा.
 note_hi: इलाज शुरू होने से पहले कृपया कुल खर्च के बारे में हमसे पूछें।

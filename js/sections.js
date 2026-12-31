@@ -183,6 +183,7 @@
         var panel = h("div", { class: "fee-panel", role: "tabpanel", id: id, "aria-labelledby": id + "-tab", lang: l, hidden: i === 0 ? null : "hidden" },
           meta["intro_" + l] ? h("p", { class: "fee-intro", text: meta["intro_" + l] }) : null,
           h("div", { class: "fee-tables" }, groups.map(function (g) { return table(g, l); })),
+          meta["session_note_" + l] ? h("p", { class: "fee-session-note", text: meta["session_note_" + l] }) : null,
           h("div", { class: "fee-foot" },
             meta["note_" + l] ? h("p", { text: meta["note_" + l] }) : null,
             meta.updated ? h("p", { class: "fee-updated", text: (meta["updated_" + l] || "Rates updated on") + ": " + meta.updated }) : null));
