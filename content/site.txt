@@ -90,7 +90,7 @@ hero_badge_text: Consultant Physiotherapist
 hero_image: images/hero.jpg
 hero_image_alt: Physiotherapist guiding a patient through a knee exercise at Anshin clinic
 # Placeholder numbers (TODO) — replace with real figures before going live
-stat1_number: TODO: 12+
+stat1_number: 14+
 stat1_label: years in practice
 stat2_number: 5.0
 stat2_label: Google rating
