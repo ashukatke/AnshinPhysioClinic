@@ -169,7 +169,13 @@
               h("td", { class: "num", text: N(A.rupees(it.price), l) }));
           })));
       }
+      var head = A.sectionHead(meta.title_en || T("nav_fees"), null);
+      var heading = head.querySelector("h2");
       function select(i, focus) {
+        // the heading follows the chosen language
+        var l = LANGS[i][0];
+        heading.textContent = meta["title_" + l] || meta.title_en || T("nav_fees");
+        if (l === "en") heading.removeAttribute("lang"); else heading.setAttribute("lang", l);
         pairs.forEach(function (p, j) {
           p[0].setAttribute("aria-selected", String(i === j));
           p[0].tabIndex = i === j ? 0 : -1;
@@ -205,7 +211,7 @@
 
       return h("section", { class: "section", id: "charges" },
         h("div", { class: "wrap" },
-          A.sectionHead(meta.title_en || T("nav_fees"), null),
+          head,
           tabs,
           pairs.map(function (p) { return p[1]; })));
     },

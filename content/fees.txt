@@ -28,6 +28,8 @@
 
 type: section
 title_en: Charges
+title_mr: शुल्क
+title_hi: शुल्क
 tabs_label: Choose language
 tab_en: English
 tab_mr: मराठी
