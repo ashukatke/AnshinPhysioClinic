@@ -29,7 +29,7 @@
     label_see_reviews_on: "See reviews on {platform}", label_map: "Map to {clinic_name}",
     label_photo_todo: "TODO: add photo", label_theme_picker: "Colour theme",
     label_todo_counter: "TODO items on this page", label_form_name: "Name", label_form_problem: "Problem",
-    label_form_time: "Preferred time", nav_devices: "Equipment", nav_fees: "Fees", nav_internship: "Internships"
+    label_form_time: "Preferred time", nav_devices: "Equipment", nav_fees: "Charges", nav_internship: "Internships"
   };
 
   /* ---------- Parsing ---------- */

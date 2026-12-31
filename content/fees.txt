@@ -27,7 +27,7 @@
 # =====================================================================
 
 type: section
-title_en: Fees and rates
+title_en: Charges
 tabs_label: Choose language
 tab_en: English
 tab_mr: मराठी

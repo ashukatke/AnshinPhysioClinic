@@ -196,7 +196,7 @@
         select((n + pairs.length) % pairs.length, true);
       });
 
-      return h("section", { class: "section", id: "fees" },
+      return h("section", { class: "section", id: "charges" },
         h("div", { class: "wrap" },
           A.sectionHead(meta.title_en || T("nav_fees"), null),
           tabs,

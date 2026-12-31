@@ -68,7 +68,7 @@ nav_conditions: What we treat
 nav_doctor: Our doctor
 nav_services: Services
 nav_devices: Equipment
-nav_fees: Fees
+nav_fees: Charges
 nav_reviews: Reviews
 nav_visit: Visit us
 nav_internship: Internships
