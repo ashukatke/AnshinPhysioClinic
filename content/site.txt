@@ -52,11 +52,11 @@ open_days: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday
 open_days_label: Monday to Saturday
 open_hours: 08:00-13:00, 17:00-20:00
 closed_days: Sunday
-instagram:
+instagram: https://www.instagram.com/anshinrehab/
 facebook:
-google_review_link:
+google_review_link: https://share.google/NWxPF6ae3q9asOJ0t
 justdial_link:
-practo_link:
+practo_link: https://www.practo.com/pune/therapist/mayuri-katke-physiotherapist-1
 
 # ---------- Top bar ----------
 topbar_text: Mon–Sat {hours}. {closed_days} closed.
@@ -92,7 +92,7 @@ hero_image_alt: Physiotherapist guiding a patient through a knee exercise at Ans
 # Placeholder numbers (TODO) — replace with real figures before going live
 stat1_number: TODO: 12+
 stat1_label: years in practice
-stat2_number: TODO: 4.9
+stat2_number: 5.0
 stat2_label: Google rating
 stat3_number: TODO: 5,000+
 stat3_label: patients treated
@@ -126,10 +126,10 @@ journey_text: What happens from the first message to the day you no longer need 
 
 # ---------- Reviews ----------
 reviews_title: What patients say
-reviews_text: Real reviews from Google, Justdial and Practo.
-# Placeholder (TODO) — copy the real rating and count from your Google profile
-reviews_rating: TODO: 4.9
-reviews_count: TODO: 150+
+reviews_text: Shared on Google, in their own words.
+# From the Google listing on 31-12-2026 — update now and then
+reviews_rating: 5.0
+reviews_count: 226
 reviews_more: Read all reviews on Google
 
 # ---------- Gallery ----------

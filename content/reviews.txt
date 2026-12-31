@@ -5,23 +5,39 @@
 #  stars:  1 to 5
 #  text:   the review (keep it short; trim long ones)
 #
-#  The three below are SAMPLE text marked TODO. Replace them with real
-#  reviews (and remove "TODO:") before the website goes live.
+#  The reviews below are real Google reviews (shortened; "…" marks a cut),
+#  copied on 31-12-2026. Reviewers are shown by first name and last
+#  initial only.
 #  Only use reviews that are already public. Never add patient
 #  phone numbers or medical details that are not in the public review.
 # =====================================================================
 
-name: TODO: Sample reviewer
+name: Vidula D.
 source: Google
 stars: 5
-text: TODO: Sample review. Replace with a real Google review. Describe the problem, how the treatment went and the result.
+text: She explained every exercise in detail and made sure I understood everything properly. … My pain has reduced, and I feel much more relaxed and confident.
 ---
-name: TODO: Sample reviewer
-source: Practo
+name: Bhaumik P.
+source: Google
 stars: 5
-text: TODO: Sample review. Replace with a real Practo review.
+text: Visited for neck stiffness and pain. Got relief from pain in 6 sessions. Dr Mayuri was kind enough to address all my queries patiently.
 ---
-name: TODO: Sample reviewer
-source: Justdial
+name: Abha R.
+source: Google
 stars: 5
-text: TODO: Sample review. Replace with a real Justdial review.
+text: After my wrist injury, … her caring nature, patience, and expert guidance helped me regain wrist movement and strength.
+---
+name: Kirankumar W.
+source: Google
+stars: 5
+text: I consulted Dr. Mayuri ma’am for my upper back pain. … She listened to my problem patiently and tried to understand the actual root cause instead of just treating the symptoms.
+---
+name: Sanjana P.
+source: Google
+stars: 5
+text: She was extremely helpful, made a genuine effort to manage my pain, and patiently explained everything, including the post-therapy care.
+---
+name: Jyoti K.
+source: Google
+stars: 5
+text: She also has a lot of patience and clears all our doubts instantly! She treats like a family member!
