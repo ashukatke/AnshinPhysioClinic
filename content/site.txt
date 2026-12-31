@@ -106,12 +106,12 @@ doctor_title: Meet your physiotherapist
 doctor_name: Dr. Mayuri A. Katke (PT)
 doctor_role: Founder & Senior Consultant Orthopaedic Physiotherapist, Anshin Rehab & Physiotherapy Clinic
 # Qualifications, shown as small labels (separate with commas)
-doctor_degrees: B.P.Th. (2010), M.P.Th. in Musculoskeletal Sciences (2013), Certified Orthopaedic Manual Therapist, IASTM, Certified Laser Therapist, Certified Matrix Rhythm Therapist
+doctor_degrees: B.P.Th. (2010), M.P.Th. in Musculoskeletal Sciences (2013), Certified Orthopaedic Manual Therapist, Certified IASTM Practitioner, Certified Laser Therapist, Certified Matrix Rhythm Therapist
 doctor_registration: Reg. No. 2013/05/PT/002826
 doctor_image: images/doctor.jpg
 # Profile paragraphs: doctor_text, doctor_text2 … doctor_text6 (leave out any you don't need)
 doctor_text: Dr. Mayuri Katke (PT) is an experienced Orthopaedic Physiotherapist and the founder of Anshin Rehab & Physiotherapy Clinic, Pune, established in February 2023. With a strong academic background in orthopaedic physiotherapy and a passion for helping people regain their mobility, strength and confidence, she is committed to personalised, evidence-based physiotherapy care.
-doctor_text2: She holds a Bachelor of Physiotherapy (B.P.Th., 2010) and a Master of Physiotherapy (M.P.Th.) in Musculoskeletal Sciences (2013), with specialised certifications in Orthopaedic Manual Therapy, Instrument-Assisted Soft Tissue Mobilisation (IASTM), Laser Therapy and Matrix Rhythm Therapy.
+doctor_text2: She holds a Bachelor of Physiotherapy (B.P.Th., 2010) and a Master of Physiotherapy (M.P.Th.) in Musculoskeletal Sciences (2013). She is a Certified Orthopaedic Manual Therapist, a Certified Practitioner of Instrument-Assisted Soft Tissue Mobilisation (IASTM), a Certified Laser Therapist and a Certified Matrix Rhythm Therapist.
 doctor_text3: Her clinical expertise covers the assessment and management of musculoskeletal and orthopaedic conditions, including back and neck pain, shoulder pain, cervical and lumbar spine disorders, sports injuries, joint pain, post-operative rehabilitation, arthritis and mobility problems.
 doctor_text4: Dr. Mayuri believes that successful rehabilitation goes beyond temporary pain relief. Her treatment focuses on finding the root cause of the problem, restoring functional movement, improving strength and preventing recurrence, through individualised treatment plans and guided therapeutic exercise.
 doctor_text5: At Anshin, she emphasises one-to-one patient attention, ethical clinical practice, and advanced physiotherapy techniques with modern rehabilitation equipment.
