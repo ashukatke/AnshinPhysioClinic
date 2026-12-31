@@ -150,3 +150,17 @@ en: Manual therapy
 mr: मॅन्युअल थेरपी
 hi: मैनुअल थेरेपी
 price: 700
+---
+type: group
+name_en: Home visits
+name_mr: घरी भेट
+name_hi: घर पर विज़िट
+unit_en: Per visit; varies with distance and condition
+unit_mr: प्रति भेट; अंतर व रुग्णाच्या स्थितीनुसार बदलते
+unit_hi: प्रति विज़िट; दूरी और मरीज़ की स्थिति के अनुसार बदलता है
+---
+type: item
+en: Home visit physiotherapy
+mr: घरी भेट देऊन फिजिओथेरपी
+hi: घर पर फिजियोथेरेपी
+price: 1000-1500
