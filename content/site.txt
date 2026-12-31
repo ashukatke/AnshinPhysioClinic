@@ -106,7 +106,7 @@ doctor_title: Meet your physiotherapist
 doctor_name: Dr. Mayuri A. Katke (PT)
 doctor_role: Founder & Senior Consultant Orthopaedic Physiotherapist, Anshin Rehab & Physiotherapy Clinic
 # Qualifications, shown as small labels (separate with commas)
-doctor_degrees: B.P.Th. (2010), M.P.Th. in Musculoskeletal Sciences (2013), Orthopaedic Manual Therapy, IASTM, Laser Therapy, Matrix Rhythm Therapy
+doctor_degrees: B.P.Th. (2010), M.P.Th. in Musculoskeletal Sciences (2013), Certified Orthopaedic Manual Therapist, IASTM, Certified Laser Therapist, Certified Matrix Rhythm Therapist
 doctor_registration: Reg. No. 2013/05/PT/002826
 doctor_image: images/doctor.jpg
 # Profile paragraphs: doctor_text, doctor_text2 … doctor_text6 (leave out any you don't need)
