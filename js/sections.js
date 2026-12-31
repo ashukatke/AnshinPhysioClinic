@@ -148,6 +148,9 @@
       if (!groups.length) return null;
 
       var LANGS = [["en", "English"], ["mr", "मराठी"], ["hi", "हिंदी"]];
+      // Marathi and Hindi tabs show numbers in Devanagari digits unless fees.txt says "native_digits: no"
+      var native = String(meta.native_digits || "yes").toLowerCase() !== "no";
+      function N(text, l) { return native ? A.digits(text, l) : String(text == null ? "" : text); }
       var pairs = [];
       var tabs = h("div", { class: "fee-tabs", role: "tablist", "aria-label": meta.tabs_label || "Choose language" });
 
@@ -155,15 +158,15 @@
         var info = g.info;
         return h("table", { class: "fee-table" },
           h("caption", null,
-            h("span", { class: "fee-group", text: info["name_" + l] || info.name_en || "" }),
-            info["unit_" + l] ? h("span", { class: "fee-unit", text: info["unit_" + l] }) : null),
+            h("span", { class: "fee-group", text: N(info["name_" + l] || info.name_en || "", l) }),
+            info["unit_" + l] ? h("span", { class: "fee-unit", text: N(info["unit_" + l], l) }) : null),
           h("thead", null, h("tr", null,
             h("th", { scope: "col", text: meta["col_service_" + l] || "Service" }),
             h("th", { scope: "col", class: "num", text: meta["col_rate_" + l] || "Rate" }))),
           h("tbody", null, g.items.map(function (it) {
             return h("tr", null,
-              h("th", { scope: "row", text: it[l] || it.en }),
-              h("td", { class: "num", text: A.rupees(it.price) }));
+              h("th", { scope: "row", text: N(it[l] || it.en, l) }),
+              h("td", { class: "num", text: N(A.rupees(it.price), l) }));
           })));
       }
       function select(i, focus) {
@@ -181,12 +184,12 @@
           "aria-selected": String(i === 0), tabindex: i === 0 ? "0" : "-1",
           text: meta["tab_" + l] || lang[1], onclick: function () { select(i, false); } });
         var panel = h("div", { class: "fee-panel", role: "tabpanel", id: id, "aria-labelledby": id + "-tab", lang: l, hidden: i === 0 ? null : "hidden" },
-          meta["intro_" + l] ? h("p", { class: "fee-intro", text: meta["intro_" + l] }) : null,
+          meta["intro_" + l] ? h("p", { class: "fee-intro", text: N(meta["intro_" + l], l) }) : null,
           h("div", { class: "fee-tables" }, groups.map(function (g) { return table(g, l); })),
-          meta["session_note_" + l] ? h("p", { class: "fee-session-note", text: meta["session_note_" + l] }) : null,
+          meta["session_note_" + l] ? h("p", { class: "fee-session-note", text: N(meta["session_note_" + l], l) }) : null,
           h("div", { class: "fee-foot" },
-            meta["note_" + l] ? h("p", { text: meta["note_" + l] }) : null,
-            meta.updated ? h("p", { class: "fee-updated", text: (meta["updated_" + l] || "Rates updated on") + ": " + meta.updated }) : null));
+            meta["note_" + l] ? h("p", { text: N(meta["note_" + l], l) }) : null,
+            meta.updated ? h("p", { class: "fee-updated", text: N((meta["updated_" + l] || "Rates updated on") + ": " + meta.updated, l) }) : null));
         tabs.appendChild(tab);
         pairs.push([tab, panel]);
       });

@@ -64,6 +64,13 @@
     return p.length > 1 && p[1] !== p[0] ? fmt(p[0]) + " – " + fmt(p[1]) : fmt(p[0]);
   };
 
+  /* ---------- Devanagari digits for Marathi and Hindi: "₹1,500" -> "₹१,५००" ---------- */
+  var DEV = "०१२३४५६७८९";
+  A.digits = function (str, lang) {
+    str = String(str == null ? "" : str);
+    return lang === "mr" || lang === "hi" ? str.replace(/[0-9]/g, function (d) { return DEV[+d]; }) : str;
+  };
+
   /* ---------- TODO placeholders ---------- */
   var TODO_RE = /^\s*TODO:\s*/i;
   A.isTodo = function (v) { return TODO_RE.test(String(v || "")); };

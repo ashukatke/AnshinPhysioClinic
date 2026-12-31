@@ -54,6 +54,8 @@ Open `content/fees.txt` and change the number after `price:`, using digits only:
 
 To add a service, copy a `type: item` block, paste it under the right group, and fill in all three languages (`en:`, `mr:`, `hi:`) and the price. The content checker reports any missing language or badly written price.
 
+- Always type prices with ordinary digits (600, 1000-1500). The मराठी and हिंदी tabs show them as Devanagari digits (₹६००) automatically. To turn this off, set `native_digits: no` in `fees.txt`.
+
 ## Updating reviews (once a month, about 10 minutes)
 1. Open the clinic's Google listing: https://share.google/NWxPF6ae3q9asOJ0t, then **Reviews**, sorted by **Newest**.
 2. In `content/site.txt`, update the two numbers Google shows:

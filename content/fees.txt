@@ -52,6 +52,8 @@ updated_en: Rates updated on
 updated_mr: दर अद्ययावत केल्याचा दिनांक
 updated_hi: दरें अपडेट करने की तारीख़
 updated: 31-12-2026
+# Marathi and Hindi tabs show numbers as ०१२३४५६७८९. Write "no" to show 0123456789 instead.
+native_digits: yes
 ---
 type: group
 name_en: Consultation and registration
