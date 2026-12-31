@@ -126,7 +126,7 @@
           A.sectionHead(T("devices_title"), T("devices_text")),
           h("ul", { class: "dev-grid" }, D.devices.map(function (d) {
             return h("li", { class: "dev" + (d.image ? " has-img" : "") },
-              d.image ? h("div", { class: "dev-img" }, A.img(d.image, d.title, d.title)) : h("span", { class: "dev-ic" }, icon("device")),
+              d.image ? h("div", { class: "dev-img" }, A.img(d.image, d.title, d.title)) : h("span", { class: "dev-ic" }, icon(A.iconNames.indexOf(d.icon) > -1 ? d.icon : "device")),
               h("h3", { text: d.title }), h("p", { text: A.fill(d.text) }));
           }))));
     },

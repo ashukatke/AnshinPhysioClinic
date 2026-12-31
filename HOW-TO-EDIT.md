@@ -96,6 +96,8 @@ Each block in `hero-hexagons.txt` has a `goes_to:` line with a group name from `
 | Gallery 4 | `images/gallery/devices.jpg` | 800 × 600 | |
 | Gallery 5 | `images/gallery/session.jpg` | 800 × 600 | Get the patient's consent, or hide their face |
 | Equipment photos (optional) | `images/devices/<name>.jpg` | 800 × 600 | Add the path to `devices.txt` as `image:` |
+
+Each equipment card shows a symbol chosen with `icon:` in `devices.txt` (tens, ultrasound, traction, laser, muscle, iastm, cupping, hotpack, cryo, exercise, wheel). If you add a photo with `image:`, the photo replaces the symbol on that card.
 | Logo | `images/brand/logo.svg` and `logo-white.svg` | — | Made from the CDR logo. Don't rename |
 | Marathi wordmark | `images/brand/logo-marathi.svg` | — | Made from the Marathi CDR logo |
 

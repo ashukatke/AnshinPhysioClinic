@@ -395,9 +395,9 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
 /* 12. Services (a list, not cards) ----------------------------------- */
 .svc-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 3rem; }
 .svc { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; padding: 1.4rem 0; border-top: 1px solid var(--line); }
-.svc .ic, .dev-ic { width: 48px; height: 48px; border-radius: 14px; background: var(--band); color: var(--icon); display: grid; place-items: center; }
+.svc .ic { width: 48px; height: 48px; border-radius: 14px; background: var(--band); color: var(--icon); display: grid; place-items: center; }
 .section.band .svc .ic { background: #fff; }
-.svc .ic svg, .dev-ic svg { width: 26px; height: 26px; }
+.svc .ic svg { width: 26px; height: 26px; }
 .svc p { color: var(--muted); margin-top: .25rem; }
 .svc-toggle { display: none; }
 
@@ -405,7 +405,11 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
 .dev-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 44%), 1fr)); gap: 1rem; }
 .dev { background: var(--bg); border: 1px solid var(--line); border-radius: var(--r-md); padding: 1.3rem; }
 .section.band .dev { background: #fff; }
-.section.band .dev-ic { background: var(--band); }
+.dev-ic { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; color: var(--indigo);
+  background: radial-gradient(circle at 35% 30%, #fff 0%, var(--band) 60%, color-mix(in srgb, var(--band) 85%, var(--ocean)) 100%);
+  box-shadow: inset 0 0 0 2px #fff, 0 6px 16px -8px color-mix(in srgb, var(--ocean) 55%, transparent); }
+.dev-ic svg { width: 36px; height: 36px; }
+.dev-ic .acc { stroke: var(--saffron); }
 .dev-img { aspect-ratio: 4 / 3; border-radius: var(--r-sm); overflow: hidden; margin-bottom: 1rem; }
 .dev-img img, .dev-img .ph { width: 100%; height: 100%; object-fit: cover; }
 .dev-ic + h3 { margin-top: 1rem; }
@@ -611,8 +615,9 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
 
   /* equipment: one compact column, icon beside the text */
   .dev-grid { grid-template-columns: 1fr; gap: .7rem; }
-  .dev { display: grid; grid-template-columns: 44px 1fr; column-gap: .9rem; padding: 1rem; align-items: start; }
-  .dev-ic { width: 44px; height: 44px; grid-row: span 2; }
+  .dev { display: grid; grid-template-columns: 54px 1fr; column-gap: .9rem; padding: 1rem; align-items: start; }
+  .dev-ic { width: 54px; height: 54px; grid-row: span 2; }
+  .dev-ic svg { width: 32px; height: 32px; }
   .dev-ic + h3 { margin-top: 0; }
   .dev-img { grid-column: 1 / -1; }
   .dev h3 { font-size: 1.05rem; }

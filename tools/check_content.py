@@ -21,6 +21,8 @@ CONTENT = ROOT / "content"
 
 SECTIONS = {"hero", "journey", "conditions", "doctor", "services", "devices", "fees",
             "reviews", "gallery", "internship", "faq", "visit"}
+DEVICE_ICONS = {"tens", "ultrasound", "traction", "laser", "muscle", "iastm", "cupping",
+                "hotpack", "cryo", "exercise", "wheel", "device"}
 ICONS = {"spine", "knee", "hand", "run", "brain", "cup", "home", "woman", "senior", "heart"}
 PLACEHOLDERS = {"hours", "hours_short", "days", "address", "phone", "n", "count",
                 "rating", "source", "platform"}
@@ -143,6 +145,8 @@ for fname, required in BLOCK_FILES.items():
                 check_image(val, f"{fname}:{n}")
         if fname == "services.txt" and "icon" in data and data["icon"][0] not in ICONS:
             errors.append(f"{fname}:{data['icon'][1]}: unknown icon '{data['icon'][0]}' (use one of: {', '.join(sorted(ICONS))})")
+        if fname == "devices.txt" and data.get("icon", ("", 0))[0] and data["icon"][0] not in DEVICE_ICONS:
+            errors.append(f"{fname}:{data['icon'][1]}: unknown icon '{data['icon'][0]}' (use one of: {', '.join(sorted(DEVICE_ICONS))})")
         if fname == "reviews.txt" and "stars" in data and data["stars"][0] not in {"1", "2", "3", "4", "5"}:
             errors.append(f"{fname}:{data['stars'][1]}: stars must be a number from 1 to 5")
         if fname == "conditions.txt" and "group" in data:
