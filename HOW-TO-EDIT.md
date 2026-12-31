@@ -54,6 +54,26 @@ Open `content/fees.txt` and change the number after `price:`, using digits only:
 
 To add a service, copy a `type: item` block, paste it under the right group, and fill in all three languages (`en:`, `mr:`, `hi:`) and the price. The content checker reports any missing language or badly written price.
 
+## Updating reviews (once a month, about 10 minutes)
+1. Open the clinic's Google listing: https://share.google/NWxPF6ae3q9asOJ0t, then **Reviews**, sorted by **Newest**.
+2. In `content/site.txt`, update the two numbers Google shows:
+   `reviews_rating: 5.0` and `reviews_count: 226`.
+3. To add a new review, open `content/reviews.txt`, copy a block, paste it **at the top**, and fill it in:
+   ```
+   name: First name and last initial, e.g. Priya S.
+   source: Google
+   stars: 5
+   text: One or two sentences from the review. Use … where you cut.
+   ---
+   ```
+4. Keep about **6 reviews** (two neat rows). Delete the oldest block when you add a new one.
+5. Save and upload to GitHub. The automatic check confirms nothing is broken.
+
+Tips:
+- Pick reviews that mention different problems (back, knee, neck, sports, after surgery). Visitors look for their own problem.
+- Copy the patient's words as they wrote them; only shorten, never change them.
+- Use only reviews that are public on Google, Practo or Justdial. Never add a patient's phone number or medical details that aren't in their public review.
+
 ## Hide, show or reorder sections
 In `site.txt`, edit the `sections:` line. Remove a name to hide that section, or move names to reorder them. The white and pale backgrounds alternate automatically.
 
