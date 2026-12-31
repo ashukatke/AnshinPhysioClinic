@@ -1,20 +1,21 @@
 # =====================================================================
 #  GALLERY — photos of the clinic. Put photos in images/gallery/
-#  image:   file path
+#  image:   file path (portrait photos work best: 900 x 1200)
 #  caption: short description (also helps Google understand the photo)
+#  Add more blocks for more photos; the gallery grows by itself.
 # =====================================================================
 
+image: images/gallery/entrance.jpg
+caption: Clinic entrance, Elite Transbay
+---
 image: images/gallery/reception.jpg
-caption: Reception at Anshin, Elite Transbay, Balewadi
+caption: Reception desk
 ---
-image: images/gallery/treatment-room.jpg
-caption: Private treatment room
+image: images/gallery/waiting-area.jpg
+caption: Waiting area
 ---
-image: images/gallery/exercise-area.jpg
-caption: Exercise and rehab area
+image: images/gallery/consultation-room.jpg
+caption: Consultation room
 ---
-image: images/gallery/devices.jpg
-caption: Electrotherapy devices
----
-image: images/gallery/session.jpg
-caption: One-to-one session with Dr. Mayuri
+image: images/gallery/consultation-entry.jpg
+caption: Consultation room entrance
