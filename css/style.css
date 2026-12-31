@@ -261,7 +261,7 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
 .hero-stats span { font-size: .92rem; color: var(--hero-muted); }
 .hero-visual { position: relative; min-width: 0; }
 /* the ANSHIN name above the honeycomb */
-.hero-wordmark { display: block; width: 78%; max-width: 420px; height: auto; margin: 0 0 1.6rem 4%; }
+.hero-wordmark { display: block; width: 78%; max-width: 420px; height: auto; margin: 0 auto 1.6rem; }
 
 /* single photo (used only when hero-hexagons.txt is empty) */
 .hero-photo { border-radius: 200px 200px var(--r-lg) var(--r-lg); overflow: hidden; aspect-ratio: 4 / 5; }
