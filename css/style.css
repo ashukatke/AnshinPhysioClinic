@@ -8,7 +8,8 @@
      4. Buttons              12. Services
      5. Loading screen       13. Equipment
      6. Top bar + header     14. Reviews
-     7. First screen (hero)  15. Gallery, internships, FAQ
+     7. First screen (hero)  14b. Fees (rate list)
+                             15. Gallery, internships, FAQ
         honeycomb, tagline   16. Visit + appointment form
      8. Sections, photo      17. Footer + phone action bar
         placeholders, TODO   18. Development tools
@@ -33,7 +34,7 @@
   --wa-green: #107C41;      /* WhatsApp buttons, 5.3:1 contrast with white */
   --star: #C77700;          /* rating stars, readable on white */
 
-  --font-head: "Jost", "Century Gothic", "Futura", sans-serif;
+  --font-head: "Jost", "Hind", "Century Gothic", "Futura", sans-serif; /* Hind covers Marathi and Hindi */
   --font-body: "Hind", "Segoe UI", system-ui, sans-serif;
 
   --wrap: 1180px;
@@ -233,7 +234,7 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
 }
 .site-header .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 76px; position: relative; }
 .brand img { height: 60px; width: auto; }
-.nav { display: flex; gap: 1.5rem; margin-left: auto; }
+.nav { display: flex; gap: 1.25rem; margin-left: auto; }
 .nav a { text-decoration: none; font: 500 1rem var(--font-head); color: var(--indigo-ink); }
 .nav a:hover { color: var(--indigo); text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--saffron); text-decoration-thickness: 2px; }
 .header-cta { display: flex; gap: .6rem; }
@@ -419,6 +420,25 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
 .rev-by { margin-top: auto; display: flex; justify-content: space-between; gap: .5rem; color: var(--muted); font-size: .92rem; }
 .rev-by b { color: var(--indigo-ink); font-weight: 600; }
 
+/* 14b. Fees: rate list in English, Marathi and Hindi ----------------- */
+.fee-tabs { display: inline-flex; gap: .25rem; padding: .3rem; border-radius: 999px; background: var(--band); border: 1px solid var(--line); margin-bottom: 1.6rem; }
+.section.band .fee-tabs { background: #fff; }
+.fee-tabs [role="tab"] { font: 500 1rem/1 var(--font-head); padding: .65rem 1.2rem; border-radius: 999px; border: 0; background: transparent; color: var(--indigo-ink); cursor: pointer; min-height: 44px; }
+.fee-tabs [role="tab"][aria-selected="true"] { background: var(--indigo); color: #fff; }
+.fee-intro { color: var(--muted); font-size: 1.05rem; max-width: 64ch; margin-bottom: 1.6rem; }
+.fee-tables { columns: 2 380px; column-gap: 2.5rem; }
+.fee-table { width: 100%; border-collapse: collapse; break-inside: avoid; margin-bottom: 2rem; background: transparent; }
+.fee-table caption { text-align: left; padding-bottom: .6rem; border-bottom: 2px solid var(--accent-rule); }
+.fee-group { display: block; font: 600 1.15rem/1.3 var(--font-head); color: var(--head); }
+.fee-unit { display: block; color: var(--muted); font-size: .95rem; margin-top: .15rem; }
+.fee-table thead th { font: 500 .85rem var(--font-body); color: var(--muted); text-align: left; padding: .7rem 0 .4rem; }
+.fee-table tbody th, .fee-table tbody td { padding: .75rem 0; border-top: 1px solid var(--line); text-align: left; vertical-align: baseline; font-weight: 400; }
+.fee-table tbody th { padding-right: 1rem; }
+.fee-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.fee-table tbody .num { font: 600 1.05rem var(--font-head); color: var(--indigo); }
+.fee-foot { display: grid; gap: .3rem; color: var(--muted); font-size: .97rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+.fee-updated { font-size: .9rem; }
+
 /* 15. Gallery, internships, FAQ -------------------------------------- */
 .gal { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 200px; gap: .8rem; }
 .gal li { border-radius: var(--r-md); overflow: hidden; position: relative; }
@@ -569,6 +589,8 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
 }
 @media (max-width: 600px) {
   .section { padding-block: 3rem; }
+  .fee-tabs { display: flex; }
+  .fee-tabs [role="tab"] { flex: 1; padding-inline: .5rem; }
   .tagline-band .wrap { gap: .6rem; padding-block: 1rem; }
   .tagline-band .wrap::before, .tagline-band .wrap::after { max-width: 28px; }
   .tl-dot { display: none; }

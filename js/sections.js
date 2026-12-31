@@ -128,6 +128,81 @@
           }))));
     },
 
+    /* ---------- Fees: rate list with English / मराठी / हिंदी tabs ----------
+       All three languages are in the page (inactive ones hidden), so the
+       full rate list is published online and readable by search engines. */
+    fees: function (D) {
+      var rows = D.fees || [];
+      var meta = rows.filter(function (r) { return r.type === "section"; })[0] || {};
+      var groups = [], cur = null;
+      rows.forEach(function (r) {
+        if (r.type === "group") { cur = { info: r, items: [] }; groups.push(cur); }
+        else if (r.type === "item") {
+          if (!cur) { cur = { info: {}, items: [] }; groups.push(cur); }
+          cur.items.push(r);
+        }
+      });
+      if (!groups.length) return null;
+
+      var LANGS = [["en", "English"], ["mr", "मराठी"], ["hi", "हिंदी"]];
+      var pairs = [];
+      var tabs = h("div", { class: "fee-tabs", role: "tablist", "aria-label": meta.tabs_label || "Choose language" });
+
+      function table(g, l) {
+        var info = g.info;
+        return h("table", { class: "fee-table" },
+          h("caption", null,
+            h("span", { class: "fee-group", text: info["name_" + l] || info.name_en || "" }),
+            info["unit_" + l] ? h("span", { class: "fee-unit", text: info["unit_" + l] }) : null),
+          h("thead", null, h("tr", null,
+            h("th", { scope: "col", text: meta["col_service_" + l] || "Service" }),
+            h("th", { scope: "col", class: "num", text: meta["col_rate_" + l] || "Rate" }))),
+          h("tbody", null, g.items.map(function (it) {
+            return h("tr", null,
+              h("th", { scope: "row", text: it[l] || it.en }),
+              h("td", { class: "num", text: A.rupees(it.price) }));
+          })));
+      }
+      function select(i, focus) {
+        pairs.forEach(function (p, j) {
+          p[0].setAttribute("aria-selected", String(i === j));
+          p[0].tabIndex = i === j ? 0 : -1;
+          p[1].hidden = i !== j;
+        });
+        if (focus) pairs[i][0].focus();
+      }
+
+      LANGS.forEach(function (lang, i) {
+        var l = lang[0], id = "fees-" + l;
+        var tab = h("button", { type: "button", role: "tab", id: id + "-tab", "aria-controls": id, lang: l,
+          "aria-selected": String(i === 0), tabindex: i === 0 ? "0" : "-1",
+          text: meta["tab_" + l] || lang[1], onclick: function () { select(i, false); } });
+        var panel = h("div", { class: "fee-panel", role: "tabpanel", id: id, "aria-labelledby": id + "-tab", lang: l, hidden: i === 0 ? null : "hidden" },
+          meta["intro_" + l] ? h("p", { class: "fee-intro", text: meta["intro_" + l] }) : null,
+          h("div", { class: "fee-tables" }, groups.map(function (g) { return table(g, l); })),
+          h("div", { class: "fee-foot" },
+            meta["note_" + l] ? h("p", { text: meta["note_" + l] }) : null,
+            meta.updated ? h("p", { class: "fee-updated", text: (meta["updated_" + l] || "Rates updated on") + ": " + meta.updated }) : null));
+        tabs.appendChild(tab);
+        pairs.push([tab, panel]);
+      });
+      // arrow keys move between language tabs
+      tabs.addEventListener("keydown", function (e) {
+        var i = pairs.map(function (p) { return p[0]; }).indexOf(document.activeElement);
+        if (i < 0) return;
+        var n = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: pairs.length - 1 }[e.key];
+        if (n == null) return;
+        e.preventDefault();
+        select((n + pairs.length) % pairs.length, true);
+      });
+
+      return h("section", { class: "section", id: "fees" },
+        h("div", { class: "wrap" },
+          A.sectionHead(meta.title_en || T("nav_fees"), null),
+          tabs,
+          pairs.map(function (p) { return p[1]; })));
+    },
+
     /* ---------- Reviews ---------- */
     reviews: function (D) {
       var C = A.C;

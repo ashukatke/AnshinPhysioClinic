@@ -1,0 +1,152 @@
+# =====================================================================
+#  FEES — RATE LIST IN ENGLISH, MARATHI AND HINDI
+#
+#  The new Maharashtra clinical establishments law asks clinics to show
+#  their rates in Marathi, Hindi and English, and to publish them online.
+#  This file is that rate list. The website shows it with three
+#  language tabs.
+#
+#  HOW TO CHANGE A PRICE
+#    Change the number after "price:". Write digits only, no ₹ sign:
+#      price: 600            -> shows ₹600
+#      price: 400-600        -> shows a range, ₹400 – ₹600
+#                               (the top of a range is the most you may
+#                               charge, so set it carefully)
+#
+#  HOW TO ADD A SERVICE
+#    Copy an "type: item" block, paste it under the right group and
+#    change the words in all three languages and the price.
+#
+#  Block types
+#    type: section   headings and notes for the whole rate list (first block)
+#    type: group     a heading such as "Machine-based therapy", with an
+#                    optional unit line such as "per joint, per session"
+#    type: item      one service: en, mr, hi and price
+#
+#  Marathi and Hindi wording: please have a native speaker check it.
+# =====================================================================
+
+type: section
+title_en: Fees and rates
+tabs_label: Choose language
+tab_en: English
+tab_mr: मराठी
+tab_hi: हिंदी
+intro_en: Our rates for every service, in English, Marathi and Hindi. All amounts are in Indian rupees (₹).
+intro_mr: प्रत्येक सेवेचे आमचे दर, इंग्रजी, मराठी व हिंदीत. सर्व रक्कम भारतीय रुपयांमध्ये (₹) आहे.
+intro_hi: हर सेवा की हमारी दरें, अंग्रेज़ी, मराठी और हिंदी में। सभी राशि भारतीय रुपये (₹) में है।
+col_service_en: Service
+col_service_mr: सेवा
+col_service_hi: सेवा
+col_rate_en: Rate
+col_rate_mr: दर
+col_rate_hi: दर
+note_en: Please ask us about the total cost before your treatment starts.
+note_mr: उपचार सुरू होण्यापूर्वी एकूण खर्चाबद्दल कृपया आम्हाला विचारा.
+note_hi: इलाज शुरू होने से पहले कृपया कुल खर्च के बारे में हमसे पूछें।
+updated_en: Rates updated on
+updated_mr: दर अद्ययावत केल्याचा दिनांक
+updated_hi: दरें अपडेट करने की तारीख़
+updated: 31-12-2026
+---
+type: group
+name_en: Consultation and registration
+name_mr: सल्ला व नोंदणी
+name_hi: परामर्श और पंजीकरण
+unit_en:
+unit_mr:
+unit_hi:
+---
+type: item
+en: Consultation fee
+mr: सल्ला शुल्क
+hi: परामर्श शुल्क
+price: 600
+---
+type: item
+en: Registration fee (compulsory)
+mr: नोंदणी शुल्क (अनिवार्य)
+hi: पंजीकरण शुल्क (अनिवार्य)
+price: 100
+---
+type: group
+name_en: Machine-based therapy
+name_mr: मशीनद्वारे उपचार
+name_hi: मशीन द्वारा उपचार
+unit_en: Per joint, per session
+unit_mr: प्रति सांधा, प्रति सत्र
+unit_hi: प्रति जोड़, प्रति सत्र
+---
+type: item
+en: Therapeutic ultrasound
+mr: उपचारात्मक अल्ट्रासाऊंड
+hi: चिकित्सीय अल्ट्रासाउंड
+price: 400
+---
+type: item
+en: Interferential therapy (IFT)
+mr: इंटरफेरेन्शियल थेरपी (IFT)
+hi: इंटरफेरेंशियल थेरेपी (IFT)
+price: 400
+---
+type: item
+en: Class IV laser therapy
+mr: क्लास IV लेझर थेरपी
+hi: क्लास IV लेज़र थेरेपी
+price: 1500
+---
+type: item
+en: Hot fomentation (hot pack)
+mr: गरम शेक (हॉट पॅक)
+hi: गर्म सिकाई (हॉट पैक)
+price: 100
+---
+type: item
+en: TENS (nerve stimulation for pain relief)
+mr: टेन्स (TENS) – वेदनाशमनासाठी मज्जातंतू उत्तेजन
+hi: टेन्स (TENS) – दर्द से राहत के लिए तंत्रिका उत्तेजना
+price: 400
+---
+type: item
+en: Faradic and galvanic stimulation
+mr: फॅराडिक व गॅल्व्हॅनिक उत्तेजन
+hi: फैराडिक और गैल्वेनिक उत्तेजना
+price: 500
+---
+type: item
+en: Muscle stimulation
+mr: स्नायू उत्तेजन (मसल स्टिम्युलेटर)
+hi: मांसपेशी उत्तेजना (मसल स्टिमुलेटर)
+price: 400
+---
+type: group
+name_en: Hands-on and exercise therapy
+name_mr: हाताने व व्यायामाद्वारे उपचार
+name_hi: हाथों से और व्यायाम द्वारा उपचार
+unit_en: Per joint, per session
+unit_mr: प्रति सांधा, प्रति सत्र
+unit_hi: प्रति जोड़, प्रति सत्र
+---
+type: item
+en: Exercise therapy
+mr: व्यायाम उपचार
+hi: व्यायाम चिकित्सा
+price: 700
+---
+type: item
+en: Cupping therapy
+mr: कपिंग थेरपी
+hi: कपिंग थेरेपी
+price: 1000
+---
+type: item
+en: Instrument-assisted soft tissue mobilisation (IASTM)
+mr: उपकरण-सहाय्यित सॉफ्ट टिश्यू मोबिलायझेशन (IASTM)
+hi: उपकरण की मदद से सॉफ्ट टिश्यू मोबिलाइज़ेशन (IASTM)
+price: 700
+---
+type: item
+en: Manual therapy
+mr: मॅन्युअल थेरपी
+hi: मैनुअल थेरेपी
+price: 700

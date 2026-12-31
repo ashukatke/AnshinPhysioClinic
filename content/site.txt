@@ -23,8 +23,8 @@ show_todo_markers: yes
 
 # ---------- Which sections appear, and in what order ----------
 # Remove a name to hide that section. Move names to reorder.
-# names you can use: hero, journey, conditions, doctor, services, devices, reviews, gallery, internship, faq, visit
-sections: hero, journey, conditions, doctor, services, devices, reviews, gallery, internship, faq, visit
+# names you can use: hero, journey, conditions, doctor, services, devices, fees, reviews, gallery, internship, faq, visit
+sections: hero, journey, conditions, doctor, services, devices, fees, reviews, gallery, internship, faq, visit
 
 # ---------- Clinic details (used everywhere, incl. Google search data) ----------
 clinic_name: Anshin Rehab & Physiotherapy Clinic
@@ -68,6 +68,7 @@ nav_conditions: What we treat
 nav_doctor: Our doctor
 nav_services: Services
 nav_devices: Equipment
+nav_fees: Fees
 nav_reviews: Reviews
 nav_visit: Visit us
 nav_internship: Internships

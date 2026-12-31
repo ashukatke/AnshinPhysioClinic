@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 
-SECTIONS = {"hero", "journey", "conditions", "doctor", "services", "devices",
+SECTIONS = {"hero", "journey", "conditions", "doctor", "services", "devices", "fees",
             "reviews", "gallery", "internship", "faq", "visit"}
 ICONS = {"spine", "knee", "hand", "run", "brain", "cup", "home", "woman", "senior", "heart"}
 PLACEHOLDERS = {"hours", "hours_short", "days", "address", "phone", "n", "count",
@@ -153,6 +153,37 @@ for block in blocks_of(CONTENT / "hero-hexagons.txt"):
     data = parse_kv(block)
     if "goes_to" in data and data["goes_to"][0].lower() not in groups:
         errors.append(f"hero-hexagons.txt:{data['goes_to'][1]}: goes_to '{data['goes_to'][0]}' is not a group in conditions.txt")
+# ---------- fees.txt (rate list in three languages) ----------
+current = "fees.txt"
+fees_path = CONTENT / "fees.txt"
+if fees_path.exists():
+    seen_group = False
+    for block in blocks_of(fees_path):
+        data = parse_kv(block)
+        first = block[0][0]
+        kind = data.get("type", ("", first))[0]
+        if kind not in {"section", "group", "item"}:
+            errors.append(f"fees.txt:{first}: 'type:' must be section, group or item")
+            continue
+        if kind == "group":
+            seen_group = True
+            for lang in ("en", "mr", "hi"):
+                if not data.get("name_" + lang, ("",))[0]:
+                    errors.append(f"fees.txt:{first}: group is missing 'name_{lang}:'")
+        if kind == "item":
+            if not seen_group:
+                warnings.append(f"fees.txt:{first}: item comes before any group")
+            for lang in ("en", "mr", "hi"):
+                if not data.get(lang, ("",))[0]:
+                    errors.append(f"fees.txt:{first}: item is missing '{lang}:' (all three languages are needed)")
+            price, n = data.get("price", ("", first))
+            if not re.fullmatch(r"\d+(\s*-\s*\d+)?", price):
+                errors.append(f"fees.txt:{n}: price '{price}' should be digits only, like 600 or 400-600")
+            else:
+                parts = [int(x) for x in re.split(r"\s*-\s*", price)]
+                if len(parts) == 2 and parts[0] > parts[1]:
+                    errors.append(f"fees.txt:{n}: price range '{price}' is the wrong way round")
+
 todos[:] = sorted(set(todos))
 
 # ---------- report ----------

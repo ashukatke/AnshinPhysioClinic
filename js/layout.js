@@ -10,7 +10,7 @@
   A.header = function () {
     var C = A.C;
     var links = [["#conditions", "nav_conditions"], ["#doctor", "nav_doctor"], ["#services", "nav_services"],
-      ["#devices", "nav_devices"], ["#reviews", "nav_reviews"], ["#visit", "nav_visit"]];
+      ["#devices", "nav_devices"], ["#fees", "nav_fees"], ["#reviews", "nav_reviews"], ["#visit", "nav_visit"]];
     var nav = h("nav", { class: "nav", id: "nav", "aria-label": T("label_main_menu") },
       links.map(function (l) { return h("a", { href: l[0], text: T(l[1]), onclick: close }); }));
     var menu = h("button", { class: "menu-btn", type: "button", "aria-expanded": "false", "aria-controls": "nav", text: T("label_menu"), onclick: toggle });

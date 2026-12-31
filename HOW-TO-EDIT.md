@@ -19,6 +19,7 @@ You never need to touch code. All wording is in plain text files in the `content
 | `content/journey.txt` | "Your recovery, step by step" |
 | `content/services.txt` | The services list (phones show 6, with a "Show all" button) |
 | `content/devices.txt` | Equipment at the clinic |
+| `content/fees.txt` | **Fees and rates**: the rate list in English, Marathi and Hindi, shown with three language tabs |
 | `content/reviews.txt` | Patient reviews (copied from Google, Practo or Justdial) |
 | `content/faq.txt` | Questions and answers (also shown in Google search) |
 | `content/gallery.txt` | Clinic photos |
@@ -44,6 +45,14 @@ Some words in `{curly brackets}` are filled in automatically:
 | `{phone}` | the phone number |
 
 So to **change your timings**, edit only `open_hours` (24-hour times, such as `08:00-13:00, 17:00-20:00`). The top bar, the Timings list, the FAQ and Google's data all update together.
+
+## Changing fees
+Open `content/fees.txt` and change the number after `price:`, using digits only:
+- `price: 600` shows **₹600**.
+- `price: 400-600` shows a range, **₹400 – ₹600**. The top of a range is the most you may charge.
+- Then change `updated:` in the first block to today's date.
+
+To add a service, copy a `type: item` block, paste it under the right group, and fill in all three languages (`en:`, `mr:`, `hi:`) and the price. The content checker reports any missing language or badly written price.
 
 ## Hide, show or reorder sections
 In `site.txt`, edit the `sections:` line. Remove a name to hide that section, or move names to reorder them. The white and pale backgrounds alternate automatically.

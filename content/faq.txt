@@ -13,6 +13,9 @@ a: It depends on your problem and how long you have had it. After your first ass
 q: What should I wear for my session?
 a: Comfortable, loose clothing that lets us see and move the painful area, such as track pants and a T-shirt.
 ---
+q: How much does physiotherapy cost?
+a: The full rate list, in English, Marathi and Hindi, is in the Fees section of this page. Please ask us about the total cost before your treatment starts.
+---
 q: Do you offer home visits?
 a: Yes, for patients who cannot travel, in Balewadi, Baner, Mahalunge and nearby areas. Message us on WhatsApp to check availability.
 ---

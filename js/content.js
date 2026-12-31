@@ -16,7 +16,7 @@
 (function (A) {
   "use strict";
 
-  A.FILES = ["site", "hero-hexagons", "services", "conditions", "devices", "journey", "reviews", "faq", "gallery"];
+  A.FILES = ["site", "hero-hexagons", "services", "conditions", "devices", "fees", "journey", "reviews", "faq", "gallery"];
 
   /* English fallbacks, used only if a line is missing from site.txt. */
   var DEFAULTS = {
@@ -29,7 +29,7 @@
     label_see_reviews_on: "See reviews on {platform}", label_map: "Map to {clinic_name}",
     label_photo_todo: "TODO: add photo", label_theme_picker: "Colour theme",
     label_todo_counter: "TODO items on this page", label_form_name: "Name", label_form_problem: "Problem",
-    label_form_time: "Preferred time", nav_devices: "Equipment", nav_internship: "Internships"
+    label_form_time: "Preferred time", nav_devices: "Equipment", nav_fees: "Fees", nav_internship: "Internships"
   };
 
   /* ---------- Parsing ---------- */
@@ -51,6 +51,18 @@
   }
   A.list = function (str) { return (str || "").split(",").map(function (s) { return s.trim(); }).filter(Boolean); };
   A.slug = function (str) { return String(str || "").toLowerCase().replace(/&/g, " ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); };
+
+  /* ---------- Prices: "600" -> "₹600", "400-600" -> "₹400 – ₹600" ---------- */
+  A.priceParts = function (price) {
+    return String(price || "").split("-").map(function (p) { return parseInt(p.replace(/[^\d]/g, ""), 10); })
+      .filter(function (n) { return !isNaN(n); });
+  };
+  A.rupees = function (price) {
+    var fmt = function (n) { return "₹" + n.toLocaleString("en-IN"); };
+    var p = A.priceParts(price);
+    if (!p.length) return A.plain(price);
+    return p.length > 1 && p[1] !== p[0] ? fmt(p[0]) + " – " + fmt(p[1]) : fmt(p[0]);
+  };
 
   /* ---------- TODO placeholders ---------- */
   var TODO_RE = /^\s*TODO:\s*/i;

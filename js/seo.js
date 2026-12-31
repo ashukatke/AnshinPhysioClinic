@@ -12,6 +12,15 @@
   }
   function pad(t) { return t.length === 4 ? "0" + t : t; }
 
+  /* "₹100 – ₹1,500" from the prices in fees.txt */
+  function priceRange(D) {
+    var all = [];
+    (D.fees || []).forEach(function (r) { if (r.price) all = all.concat(A.priceParts(r.price)); });
+    if (!all.length) return undefined;
+    var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all);
+    return A.rupees(lo === hi ? String(lo) : lo + "-" + hi);
+  }
+
   A.seo = function (D) {
     var C = A.C, P = A.plain;
     var base = C.site_url || (location.origin + location.pathname.replace(/[^/]*$/, ""));
@@ -34,6 +43,7 @@
       hasMap: C.google_maps_link,
       areaServed: A.list(C.areas),
       medicalSpecialty: "Physiotherapy",
+      priceRange: priceRange(D),
       founder: { "@type": "Person", name: P(C.director), jobTitle: "Physiotherapist", description: P(C.doctor_degrees) },
       openingHoursSpecification: A.slots().map(function (s) {
         return { "@type": "OpeningHoursSpecification", dayOfWeek: days(), opens: pad(s[0]), closes: pad(s[1]) };
