@@ -2,8 +2,11 @@
 #  GALLERY — photos of the clinic. Put photos in images/gallery/
 #  image:   file path (portrait photos work best: 900 x 1200)
 #  caption: short description (also helps Google understand the photo)
+#  wide:    yes  for a landscape photo (1200 x 800): it takes two tiles' width
+#           (on phones it shows as a normal tile, cropped from the centre)
 #  Add more blocks for more photos; the gallery grows by itself.
 # =====================================================================
+
 
 image: images/gallery/entrance.jpg
 caption: Clinic entrance, Elite Transbay
@@ -19,3 +22,30 @@ caption: Consultation room
 ---
 image: images/gallery/consultation-entry.jpg
 caption: Consultation room entrance
+---
+image: images/gallery/walkway.jpg
+caption: Walkway to the treatment area
+---
+image: images/gallery/treatment-area.jpg
+caption: Treatment area
+wide: yes
+---
+image: images/gallery/treatment-beds.jpg
+caption: Treatment beds
+wide: yes
+---
+image: images/gallery/wall-ladder.jpg
+caption: Wall ladder and exercise cycle
+---
+image: images/gallery/exercise-aids.jpg
+caption: Exercise and balance aids
+---
+image: images/gallery/exercise-area.jpg
+caption: Exercise area with mirror
+wide: yes
+---
+image: images/gallery/laser-corner.jpg
+caption: Laser therapy corner
+---
+image: images/gallery/hot-cold-packs.jpg
+caption: Hot pack unit

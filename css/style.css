@@ -453,11 +453,19 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
 .fee-updated { font-size: .9rem; }
 
 /* 15. Gallery, internships, FAQ -------------------------------------- */
-/* gallery: tall 3:4 tiles (clinic photos are portrait), caption under each */
-.gal { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem; }
+/* gallery: 4 columns of tall 3:4 tiles, caption under each; "wide" photos take 2 */
+.gal { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-flow: row dense; gap: 1rem; }
 .gal li, .gal figure { margin: 0; }
 .gal .frame { display: block; aspect-ratio: 3 / 4; border-radius: var(--r-md); overflow: hidden; position: relative; }
 .gal img, .gal .ph { width: 100%; height: 100%; object-fit: cover; }
+/* a landscape photo marked "wide: yes" takes two tiles' width at about the same height */
+.gal li.wide { grid-column: span 2; }
+.gal li.wide .frame { aspect-ratio: 3 / 2; }
+/* exact match: two 3:4 tiles plus the gap between them */
+@supports (height: 1cqw) {
+  .gal li.wide { container-type: inline-size; }
+  .gal li.wide .frame { aspect-ratio: auto; height: calc((100cqw - 1rem) * 2 / 3); }
+}
 .gal figcaption { margin-top: .5rem; font-size: .92rem; color: var(--muted); line-height: 1.35; }
 
 .intern { display: grid; grid-template-columns: 1.3fr .7fr; gap: 2rem; align-items: center; background: var(--indigo); color: #fff; border-radius: var(--r-lg); padding: clamp(2rem, 5vw, 3.5rem); position: relative; overflow: hidden; }
@@ -635,6 +643,8 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
   /* gallery: swipe sideways on phones */
   .gal { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 64%; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 var(--gutter) .6rem; margin-inline: calc(var(--gutter) * -1); scroll-padding-inline: var(--gutter); }
   .gal li { scroll-snap-align: start; }
+  .gal li.wide { grid-column: auto; }
+  .gal li.wide .frame { aspect-ratio: 3 / 4; height: auto; }
 }
 @media (max-width: 400px) {
   :root { --gutter: 1rem; }

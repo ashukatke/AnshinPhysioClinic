@@ -251,7 +251,7 @@
         h("div", { class: "wrap" },
           A.sectionHead(T("gallery_title"), null),
           h("ul", { class: "gal" }, D.gallery.map(function (g) {
-            return h("li", null, h("figure", { class: "gal-item" },
+            return h("li", { class: String(g.wide || "").toLowerCase() === "yes" ? "wide" : null }, h("figure", { class: "gal-item" },
               h("span", { class: "frame" }, A.img(g.image, g.caption, g.caption)),
               g.caption ? h("figcaption", { text: g.caption }) : null));
           }))));
