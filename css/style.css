@@ -461,6 +461,10 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
 /* a landscape photo marked "wide: yes" takes two tiles' width at about the same height */
 .gal li.wide { grid-column: span 2; }
 .gal li.wide .frame { aspect-ratio: 3 / 2; }
+/* a "feature: yes" photo takes 2 columns and 2 rows; its picture fills the space above its caption */
+.gal li.feature { grid-column: span 2; grid-row: span 2; }
+.gal li.feature figure { height: 100%; display: flex; flex-direction: column; }
+.gal li.feature .frame { aspect-ratio: auto; flex: 1 1 0; min-height: 0; }
 /* exact match: two 3:4 tiles plus the gap between them */
 @supports (height: 1cqw) {
   .gal li.wide { container-type: inline-size; }
@@ -643,7 +647,9 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
   /* gallery: swipe sideways on phones */
   .gal { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 64%; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 var(--gutter) .6rem; margin-inline: calc(var(--gutter) * -1); scroll-padding-inline: var(--gutter); }
   .gal li { scroll-snap-align: start; }
-  .gal li.wide { grid-column: auto; }
+  .gal li.wide, .gal li.feature { grid-column: auto; grid-row: auto; }
+  .gal li.feature figure { height: auto; display: block; }
+  .gal li.feature .frame { aspect-ratio: 3 / 4; flex: none; }
   .gal li.wide .frame { aspect-ratio: 3 / 4; height: auto; }
 }
 @media (max-width: 400px) {

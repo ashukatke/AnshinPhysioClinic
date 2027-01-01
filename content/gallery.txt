@@ -4,10 +4,16 @@
 #  caption: short description (also helps Google understand the photo)
 #  wide:    yes  for a landscape photo (1200 x 800): it takes two tiles' width
 #           (on phones it shows as a normal tile, cropped from the centre)
+#  feature: yes  for one standout portrait photo (900 x 1200): it takes
+#           2 columns and 2 rows (counts as 4 tiles); a normal tile on phones
 #  Add more blocks for more photos; the gallery grows by itself.
 # =====================================================================
 
 
+image: images/gallery/entrance-door.jpg
+caption: Entrance door with Dr. Mayuri Katke's nameplate
+feature: yes
+---
 image: images/gallery/entrance.jpg
 caption: Clinic entrance, Elite Transbay
 ---
