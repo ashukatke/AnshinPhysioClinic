@@ -8,7 +8,7 @@
 # =====================================================================
 
 title: Orthopaedic physiotherapy
-text: Back, neck, knee, shoulder and joint pain treated with a hands-on, exercise-led plan.
+text: Back, neck, knee, shoulder and joint pain treated with a hands-on, Electrotherapy and exercise-led plan.
 icon: knee
 ---
 title: Spine care
