@@ -56,7 +56,7 @@ open_hours: 08:00-13:00, 17:00-20:00
 closed_days: Sunday
 instagram: https://www.instagram.com/anshinrehab/
 facebook: https://www.facebook.com/share/1CmbbNHvWc/
-youtube:
+youtube: https://youtube.com/@anshinphysiotherapyclinic
 linkedin:
 x_link:
 # Optional round icons for the footer buttons: put the official icon file in
@@ -64,7 +64,7 @@ x_link:
 # Leave empty to show the name as a text button instead.
 instagram_icon: images/social/instagram.png
 facebook_icon: images/social/facebook.svg
-youtube_icon:
+youtube_icon: images/social/youtube.png
 linkedin_icon:
 x_icon:
 google_review_link: https://share.google/NWxPF6ae3q9asOJ0t
