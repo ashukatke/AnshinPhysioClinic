@@ -72,8 +72,7 @@
       h("div", null,
         h("h3", { text: T("label_find_online") }),
         h("ul", null,
-          online.map(function (s) { return h("li", null, A.ext(s[1], s[0])); }),
-          h("li", null, h("a", { href: "#internship", text: T("nav_internship") })))),
+          online.map(function (s) { return h("li", null, A.ext(s[1], s[0])); }))),
       h("p", { class: "copy", text: "© " + new Date().getFullYear() + " " + A.plain(T("footer_copyright")) })));
   };
 
