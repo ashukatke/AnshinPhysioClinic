@@ -17,9 +17,9 @@
 # theme options: glassdoor  |  indigo  |  clinical  |  saffron
 theme: glassdoor
 # show the colour-picker button (yes while choosing, no when going live)
-show_theme_picker: yes
+show_theme_picker: no
 # show yellow TODO highlights and the TODO counter (yes during development)
-show_todo_markers: yes
+show_todo_markers: no
 
 # ---------- Which sections appear, and in what order ----------
 # Remove a name to hide that section. Move names to reorder.
