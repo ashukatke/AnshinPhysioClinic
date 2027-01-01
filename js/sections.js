@@ -39,7 +39,13 @@
               bookButton(),
               h("a", { class: "btn btn-outline", href: A.tel() }, icon("phone"), T("btn_call") + " " + T("phone_display"))),
             h("div", { class: "hero-stats" }, [1, 2, 3].map(function (n) {
-              return C["stat" + n + "_number"] ? h("div", null, h("b", { text: T("stat" + n + "_number") }), h("span", { text: T("stat" + n + "_label") })) : null;
+              if (!C["stat" + n + "_number"]) return null;
+              // optional stars beside the figure: stat2_stars: 5 in site.txt
+              var s = Math.max(0, Math.min(5, parseInt(C["stat" + n + "_stars"], 10) || 0));
+              return h("div", null,
+                h("div", { class: "stat-top" }, h("b", { text: T("stat" + n + "_number") }),
+                  s ? h("span", { class: "stars", "aria-hidden": "true", text: "⭐".repeat(s) }) : null),
+                h("span", { text: T("stat" + n + "_label") }));
             }))),
           h("div", { class: "hero-visual" },
             C.hero_wordmark ? h("img", { class: "hero-wordmark", src: C.hero_wordmark, alt: "Anshin", width: "1508", height: "569" }) : null,

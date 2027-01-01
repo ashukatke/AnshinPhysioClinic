@@ -259,6 +259,8 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
 .hero-stats { display: flex; flex-wrap: wrap; gap: 2.2rem; margin-top: 2.6rem; padding-top: 1.6rem; border-top: 1px solid var(--hero-rule); }
 .hero-stats b { display: block; font: 500 2rem/1 var(--font-head); color: var(--hero-text); }
 .hero-stats span { font-size: .92rem; color: var(--hero-muted); }
+.stat-top { display: flex; align-items: center; gap: .5rem; }
+.hero-stats .stars { font-size: 1rem; line-height: 1; letter-spacing: 1px; white-space: nowrap; }
 .hero-visual { position: relative; min-width: 0; }
 /* the ANSHIN name above the honeycomb */
 .hero-wordmark { display: block; width: 78%; max-width: 420px; height: auto; margin: 0 auto 1.6rem; }

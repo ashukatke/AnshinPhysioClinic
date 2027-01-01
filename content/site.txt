@@ -107,6 +107,8 @@ stat1_number: 14+
 stat1_label: years in practice
 stat2_number: 5.0
 stat2_label: Google rating
+# stars shown beside the figure (1 to 5). Leave empty to hide them.
+stat2_stars: 5
 stat3_number: 5,000+
 stat3_label: patients treated
 
