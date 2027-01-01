@@ -50,7 +50,15 @@
       h("div", null,
         h("img", { class: "foot-logo on-dark", src: "images/brand/logo-white.svg", alt: T("clinic_name"), width: "173", height: "56" }),
         h("img", { class: "foot-logo on-light", src: "images/brand/logo.svg", alt: T("clinic_name"), width: "173", height: "56" }),
-        h("p", { text: T("footer_text") })),
+        h("p", { text: T("footer_text") }),
+        // Follow-us buttons: each shows only when its link is filled in site.txt
+        (function () {
+          var social = [["Instagram", C.instagram], ["Facebook", C.facebook], ["YouTube", C.youtube], ["LinkedIn", C.linkedin], ["X", C.x_link]]
+            .filter(function (s) { return s[1]; });
+          return h("ul", { class: "foot-social", "aria-label": T("label_follow") },
+            social.map(function (s) { return h("li", null, A.ext(s[1], s[0])); }),
+            h("li", null, h("a", { href: A.wa(), target: "_blank", rel: "noopener noreferrer", class: "foot-wa" }, icon("whatsapp"), T("label_quick_whatsapp"))));
+        })()),
       h("div", null,
         h("h3", { text: T("nav_visit") }),
         h("p", null, T("address_line1"), h("br"), T("address_line2"), h("br"), T("locality") + ", " + T("city") + " " + T("pincode")),

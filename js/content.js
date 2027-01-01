@@ -23,7 +23,7 @@
     label_skip: "Skip to content", label_menu: "Menu", label_main_menu: "Main menu",
     label_quick_actions: "Quick actions", label_quick_whatsapp: "WhatsApp", label_quick_directions: "Directions",
     label_honeycomb: "Conditions we treat", label_timings: "Timings", label_closed: "Closed",
-    label_find_online: "Find us online", label_show_all_services: "Show all {n} services",
+    label_find_online: "Find us online", label_follow: "Follow us", label_show_all_services: "Show all {n} services",
     label_show_fewer_services: "Show fewer services", label_reviews_count: "{count} reviews on Google",
     label_rating: "{rating} out of 5", label_stars: "{n} out of 5 stars", label_review_source: "on {source}",
     label_see_reviews_on: "See reviews on {platform}", label_map: "Map to {clinic_name}",

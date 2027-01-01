@@ -56,6 +56,9 @@ open_hours: 08:00-13:00, 17:00-20:00
 closed_days: Sunday
 instagram: https://www.instagram.com/anshinrehab/
 facebook:
+youtube:
+linkedin:
+x_link:
 google_review_link: https://share.google/NWxPF6ae3q9asOJ0t
 justdial_link:
 practo_link: https://www.practo.com/pune/therapist/mayuri-katke-physiotherapist-1
@@ -184,6 +187,7 @@ label_honeycomb: Conditions we treat
 label_timings: Timings
 label_closed: Closed
 label_find_online: Find us online
+label_follow: Follow us
 label_show_all_services: Show all {n} services
 label_show_fewer_services: Show fewer services
 label_reviews_count: {count} reviews on Google
