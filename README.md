@@ -14,12 +14,41 @@ Director: Dr. Mayuri A. Katke (PT). *Commitment Towards Better Joint Care.*
 2. Under Source, choose **Deploy from a branch**, then branch `main` and folder `/ (root)`.
 3. The site goes live at `https://ashukatke.github.io/AnshinPhysioClinic/`.
 
-## Preview on your computer
-Double-clicking `index.html` won't load the text files. Instead, run this in this folder:
+## View the website on your computer
+Double-clicking `index.html` does **not** work: the site reads its text from `content/*.txt`, and browsers block that for a page opened straight from a folder. Run a small local web server instead.
+
+**You need:** Python 3 (from [python.org](https://www.python.org/downloads/), tick "Add Python to PATH" when installing) and Git.
+
+**1. Get the latest version**
 ```
-python -m http.server
+cd ~/OneDrive/Desktop/Mayuri-Clinic-Docs/Website-Details/src/AnshinPhysioClinic
+git checkout main
+git pull
 ```
-Then open http://localhost:8000.
+(Use the path to your own copy of the `AnshinPhysioClinic` folder.)
+
+**2. Start the server from that folder**
+```
+python -m http.server 8000
+```
+On Windows, if `python` is not recognised, use `py -m http.server 8000`.
+
+**3. Open the site**
+
+Go to **http://localhost:8000** in any browser. Keep the terminal window open while you look; press **Ctrl+C** in it to stop the server.
+
+**Seeing an old version?**
+- Reload with **Ctrl+Shift+R** (Mac: **Cmd+Shift+R**), or open the address in a private window (**Ctrl+Shift+N**).
+- Make sure the server was started from the `AnshinPhysioClinic` folder itself. Started anywhere else, you see a file list or an older copy.
+- Check you have the latest code: `git log --oneline -1` should match the newest commit on GitHub.
+
+**Port 8000 busy?** Use another number, e.g. `python -m http.server 8080`, and open http://localhost:8080.
+
+**View it on your phone** (phone and computer on the same Wi-Fi)
+1. Start the server with `python -m http.server 8000 --bind 0.0.0.0`.
+2. Find the computer's address: on Windows run `ipconfig` and note the **IPv4 Address** (for example `192.168.1.5`); on Mac, System Settings → Wi-Fi → Details.
+3. On the phone, open `http://192.168.1.5:8000` (with your own address).
+4. If Windows asks about the firewall, allow Python on **private networks** only.
 
 ## Check the text files
 Run `python tools/check_content.py`. GitHub also runs this automatically after every change; see the **Actions** tab.
