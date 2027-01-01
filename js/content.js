@@ -80,7 +80,9 @@
   function to12(t, short) {
     var p = t.split(":"), h = parseInt(p[0], 10), m = p[1];
     var h12 = h % 12 || 12;
-    return short ? String(h12) : h12 + ":" + m + " " + (h >= 12 ? "PM" : "AM");
+    var ampm = h >= 12 ? "PM" : "AM";
+    // short (phones): "8 AM", or "8:30 AM" when the time is not on the hour
+    return h12 + (short && m === "00" ? "" : ":" + m) + " " + ampm;
   }
   A.slots = function () {
     return A.list(A.C.open_hours).map(function (s) { return s.split("-").map(function (x) { return x.trim(); }); })

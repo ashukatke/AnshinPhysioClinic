@@ -38,7 +38,7 @@ Some words in `{curly brackets}` are filled in automatically:
 | Write this | And the site shows |
 |---|---|
 | `{hours}` | 8:00 AM – 1:00 PM and 5:00 PM – 8:00 PM (from `open_hours`) |
-| `{hours_short}` | 8–1 & 5–8 |
+| `{hours_short}` | 8 AM–1 PM & 5 PM–8 PM |
 | `{days}` | Monday to Saturday (from `open_days_label`) |
 | `{closed_days}` | Sunday |
 | `{address}` | the full address |
