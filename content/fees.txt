@@ -95,7 +95,7 @@ type: item
 en: Interferential therapy (IFT)
 mr: इंटरफेरेन्शियल थेरपी (IFT)
 hi: इंटरफेरेंशियल थेरेपी (IFT)
-price: 400
+price: 500
 ---
 type: item
 en: Class IV laser therapy
@@ -113,7 +113,7 @@ type: item
 en: TENS (nerve stimulation for pain relief)
 mr: टेन्स (TENS) – वेदनाशमनासाठी मज्जातंतू उत्तेजन
 hi: टेन्स (TENS) – दर्द से राहत के लिए तंत्रिका उत्तेजना
-price: 400
+price: 500
 ---
 type: item
 en: Faradic and galvanic stimulation
@@ -125,7 +125,7 @@ type: item
 en: Muscle stimulation
 mr: स्नायू उत्तेजन (मसल स्टिम्युलेटर)
 hi: मांसपेशी उत्तेजना (मसल स्टिमुलेटर)
-price: 400
+price: 500
 ---
 type: group
 name_en: Hands-on and exercise therapy
