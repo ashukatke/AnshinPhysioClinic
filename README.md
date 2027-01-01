@@ -11,7 +11,7 @@ Director: Dr. Mayuri A. Katke (PT). *Commitment Towards Better Joint Care.*
 
 ## Publish with GitHub Pages
 1. Open the repo **Settings → Pages**.
-2. Under Source, choose **Deploy from a branch**, then branch `main` and folder `/ (root)`.
+2. Under Source, choose **Deploy from a branch**, then branch **`live`** and folder `/ (root)`.
 3. Under **Custom domain**, enter `anshinphysio.in` and click **Save** (the `CNAME` file in this repo holds the same name).
 4. At GoDaddy, open **Domain → DNS** for anshinphysio.in and set:
 
@@ -28,6 +28,23 @@ Director: Dr. Mayuri A. Katke (PT). *Commitment Towards Better Joint Care.*
 6. The site is live at **https://anshinphysio.in** (www.anshinphysio.in redirects there).
 
 If the domain ever changes, update `site_url` in `content/site.txt`, the three addresses at the top of `index.html`, `sitemap.xml`, `robots.txt` and `CNAME`.
+
+## Branches and releases
+- **`main`**: the latest work. The colour-theme button and TODO markers stay on here for reviewing.
+- **`live`**: what visitors see. GitHub Pages publishes this branch. It is `main` plus go-live settings (`show_theme_picker: no`, `show_todo_markers: no`).
+- **Tags** mark each published version: `live-v1.0`, `live-v1.1`, …
+
+**To publish new changes from `main`:**
+```
+git checkout live
+git pull
+git merge main
+python tools/check_content.py
+git tag -a live-v1.1 -m "What changed"
+git push origin live --tags
+git checkout main
+```
+The live site updates a few minutes after the push. To go back to an earlier version: `git checkout live`, `git reset --hard live-v1.0`, `git push --force origin live` (ask before doing this).
 
 ## View the website on your computer
 Double-clicking `index.html` does **not** work: the site reads its text from `content/*.txt`, and browsers block that for a page opened straight from a folder. Run a small local web server instead.
