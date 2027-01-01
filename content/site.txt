@@ -97,7 +97,7 @@ whatsapp_message: Hello Anshin Clinic, I would like to book a physiotherapy appo
 hero_title: Physiotherapy in Balewadi that gets you moving again
 hero_text: Back, neck, knee, spine, shoulder pain, sports injuries and rehab after surgery. You get a one-to-one assessment and a plan built around your body, from Dr. Mayuri A. Katke (PT) and the Anshin team.
 hero_point1: One-to-one sessions, not crowded batches
-hero_point2: Manual therapy, cupping therapy, IASTM and advance modalities
+hero_point2: Manual therapy, cupping therapy, IASTM and advanced modalities
 hero_point3: Home exercise plan you can actually follow
 hero_badge_text: Founder & Senior Consultant Physiotherapist
 hero_image: images/hero.jpg
