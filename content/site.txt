@@ -62,12 +62,11 @@ x_link:
 # Optional round icons for the footer buttons: put the official icon file in
 # images/social/ and write its path below (SVG or PNG, square, at least 96 x 96).
 # Leave empty to show the name as a text button instead.
-instagram_icon:
-facebook_icon:
+instagram_icon: images/social/instagram.png
+facebook_icon: images/social/facebook.svg
 youtube_icon:
 linkedin_icon:
 x_icon:
-whatsapp_icon:
 google_review_link: https://share.google/NWxPF6ae3q9asOJ0t
 justdial_link:
 practo_link: https://www.practo.com/pune/therapist/mayuri-katke-physiotherapist-1

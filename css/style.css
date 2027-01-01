@@ -524,8 +524,11 @@ ul.plain, .chips, .creds, .svc-list, .dev-grid, .rev-grid, .gal, .honeycomb, .he
   border: 1px solid color-mix(in srgb, currentColor 40%, transparent); font-weight: 500; line-height: 1; }
 .foot-social a:hover, .foot-social a:focus-visible { background: color-mix(in srgb, currentColor 14%, transparent); text-decoration: none; }
 .foot-social svg { width: 1.05em; height: 1.05em; }
-.foot-social a.icon-only { width: 44px; height: 44px; padding: 0; justify-content: center; }
+/* icon buttons: white circles so the brands' own colours stay clear on the dark footer */
+.foot-social a.icon-only { width: 42px; height: 42px; padding: 0; justify-content: center; background: #fff; border-color: #fff; }
+.foot-social a.icon-only:hover, .foot-social a.icon-only:focus-visible { background: #fff; transform: translateY(-2px); box-shadow: 0 6px 14px -6px rgba(0,0,0,.5); }
 .foot-social a.icon-only img { width: 22px; height: 22px; object-fit: contain; }
+[data-theme="clinical"] .foot-social a.icon-only { border-color: color-mix(in srgb, currentColor 25%, transparent); }
 .foot-phone { margin-top: .6rem; }
 .copy { grid-column: 1 / -1; border-top: 1px solid currentColor; padding-top: 1.2rem; font-size: .88rem; opacity: .85; }
 

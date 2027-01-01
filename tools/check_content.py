@@ -116,7 +116,7 @@ if "open_hours" in site:
         if not re.fullmatch(r"\d{1,2}:\d{2}\s*-\s*\d{1,2}:\d{2}", slot):
             errors.append(f"site.txt:{site['open_hours'][1]}: open_hours '{slot}' should look like 08:00-13:00")
 has_hexagons = any(blocks_of(CONTENT / "hero-hexagons.txt"))
-for key in ("doctor_image", "marathi_logo", "hero_wordmark", "instagram_icon", "facebook_icon", "youtube_icon", "linkedin_icon", "x_icon", "whatsapp_icon") + (() if has_hexagons else ("hero_image",)):
+for key in ("doctor_image", "marathi_logo", "hero_wordmark", "instagram_icon", "facebook_icon", "youtube_icon", "linkedin_icon", "x_icon") + (() if has_hexagons else ("hero_image",)):
     if key in site:
         check_image(site[key][0], f"site.txt:{site[key][1]}")
 for key in ("show_theme_picker", "show_todo_markers"):

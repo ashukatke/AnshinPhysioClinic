@@ -54,14 +54,13 @@
         // Follow-us buttons: each shows only when its link is filled in site.txt
         (function () {
           var social = [["Instagram", C.instagram, C.instagram_icon], ["Facebook", C.facebook, C.facebook_icon], ["YouTube", C.youtube, C.youtube_icon],
-                        ["LinkedIn", C.linkedin, C.linkedin_icon], ["X", C.x_link, C.x_icon], [T("label_quick_whatsapp"), A.wa(), C.whatsapp_icon]]
+                        ["LinkedIn", C.linkedin, C.linkedin_icon], ["X", C.x_link, C.x_icon]]
             .filter(function (s) { return s[1]; });
           var withIcons = social.some(function (s) { return s[2]; });
           return h("ul", { class: "foot-social" + (withIcons ? " has-icons" : ""), "aria-label": T("label_follow") },
             social.map(function (s) {
               // an icon file (from site.txt) makes a round icon button; the name stays as its accessible label
-              var inner = s[2] ? h("img", { src: s[2], alt: "", width: "24", height: "24" }) :
-                          s[1] === A.wa() ? [icon("whatsapp"), s[0]] : s[0];
+              var inner = s[2] ? h("img", { src: s[2], alt: "", width: "24", height: "24" }) : s[0];
               return h("li", null, h("a", { href: s[1], target: "_blank", rel: "noopener noreferrer",
                 class: s[2] ? "icon-only" : null, "aria-label": s[2] ? s[0] : null, title: s[2] ? s[0] : null }, inner));
             }));
