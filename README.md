@@ -11,7 +11,7 @@ Director: Dr. Mayuri A. Katke (PT). *Commitment Towards Better Joint Care.*
 
 ## Publish with GitHub Pages
 1. Open the repo **Settings → Pages**.
-2. Under Source, choose **Deploy from a branch**, then branch **`live`** and folder `/ (root)`.
+2. Under Source, choose **Deploy from a branch**, then branch **`main`** and folder `/ (root)`.
 3. Under **Custom domain**, enter `anshinphysio.in` and click **Save** (the `CNAME` file in this repo holds the same name).
 4. At GoDaddy, open **Domain → DNS** for anshinphysio.in and set:
 
@@ -30,21 +30,23 @@ Director: Dr. Mayuri A. Katke (PT). *Commitment Towards Better Joint Care.*
 If the domain ever changes, update `site_url` in `content/site.txt`, the three addresses at the top of `index.html`, `sitemap.xml`, `robots.txt` and `CNAME`.
 
 ## Branches and releases
-- **`main`**: the latest work. The colour-theme button and TODO markers stay on here for reviewing.
-- **`live`**: what visitors see. GitHub Pages publishes this branch. It is `main` plus go-live settings (`show_theme_picker: no`, `show_todo_markers: no`).
-- **Tags** mark each published version: `live-v1.0`, `live-v1.1`, …
+- **`main` is the live website.** GitHub Pages publishes it, so only finished, checked work goes into `main`.
+- **Each change is made on a short branch** from `main` (for example `add-new-photos`), checked, then merged into `main`.
+- **Each published version gets a tag made from `main`**: `live-v1.0`, `live-v1.1`, `live-v1.2`, …
+- To try the colour themes or see TODO markers while working, set `show_theme_picker: yes` or `show_todo_markers: yes` on your branch, and back to `no` before merging.
 
-**To publish new changes from `main`:**
-```
-git checkout live
-git pull
-git merge main
-python tools/check_content.py
-git tag -a live-v1.1 -m "What changed"
-git push origin live --tags
-git checkout main
-```
-The live site updates a few minutes after the push. To go back to an earlier version: `git checkout live`, `git reset --hard live-v1.0`, `git push --force origin live` (ask before doing this).
+**To tag a new version (after merging into `main`):**
+- On GitHub: **Releases → Draft a new release**, keep **Target: main**, type a **new** tag name (for example `live-v1.1`), choose **Create new tag on publish**, write what changed, **Publish release**.
+- Or in Git Bash:
+  ```
+  git checkout main
+  git pull
+  git tag -a live-v1.1 -m "What changed"
+  git push origin live-v1.1
+  ```
+Always use a new tag name: reusing an existing one keeps its old version.
+
+**To go back to an earlier version** (ask before doing this): `git checkout main`, `git revert <commit>` for the change to undo, then `git push`.
 
 ## View the website on your computer
 Double-clicking `index.html` does **not** work: the site reads its text from `content/*.txt`, and browsers block that for a page opened straight from a folder. Run a small local web server instead.
