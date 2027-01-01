@@ -55,7 +55,7 @@ open_days_label: Monday to Saturday
 open_hours: 08:00-13:00, 17:00-20:00
 closed_days: Sunday
 instagram: https://www.instagram.com/anshinrehab/
-facebook:
+facebook: https://www.facebook.com/share/1CmbbNHvWc/
 youtube:
 linkedin:
 x_link:
