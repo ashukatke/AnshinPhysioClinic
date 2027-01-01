@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ashukatke.github.io/AnshinPhysioClinic/sitemap.xml
+Sitemap: https://anshinphysio.in/sitemap.xml

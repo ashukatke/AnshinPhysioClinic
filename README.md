@@ -12,7 +12,22 @@ Director: Dr. Mayuri A. Katke (PT). *Commitment Towards Better Joint Care.*
 ## Publish with GitHub Pages
 1. Open the repo **Settings → Pages**.
 2. Under Source, choose **Deploy from a branch**, then branch `main` and folder `/ (root)`.
-3. The site goes live at `https://ashukatke.github.io/AnshinPhysioClinic/`.
+3. Under **Custom domain**, enter `anshinphysio.in` and click **Save** (the `CNAME` file in this repo holds the same name).
+4. At GoDaddy, open **Domain → DNS** for anshinphysio.in and set:
+
+   | Type | Name | Value |
+   |---|---|---|
+   | A | @ | 185.199.108.153 |
+   | A | @ | 185.199.109.153 |
+   | A | @ | 185.199.110.153 |
+   | A | @ | 185.199.111.153 |
+   | CNAME | www | ashukatke.github.io |
+
+   Delete any other **A** record for `@` and any other `www` record (GoDaddy's "Parked" or Website Builder ones). Leave **MX**, **TXT** and email-related records alone, so email keeps working.
+5. Wait until GitHub shows "DNS check successful" (usually minutes to a few hours, up to 24), then tick **Enforce HTTPS**.
+6. The site is live at **https://anshinphysio.in** (www.anshinphysio.in redirects there).
+
+If the domain ever changes, update `site_url` in `content/site.txt`, the three addresses at the top of `index.html`, `sitemap.xml`, `robots.txt` and `CNAME`.
 
 ## View the website on your computer
 Double-clicking `index.html` does **not** work: the site reads its text from `content/*.txt`, and browsers block that for a page opened straight from a folder. Run a small local web server instead.

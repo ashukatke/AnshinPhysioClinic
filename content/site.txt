@@ -29,7 +29,7 @@ sections: hero, journey, conditions, doctor, services, devices, fees, reviews, g
 # ---------- Clinic details (used everywhere, incl. Google search data) ----------
 clinic_name: Anshin Rehab & Physiotherapy Clinic
 # full web address of the live site (used by Google and link previews)
-site_url: https://ashukatke.github.io/AnshinPhysioClinic/
+site_url: https://anshinphysio.in/
 short_name: Anshin
 tagline: Commitment Towards Better Joint Care
 director: Dr. Mayuri A. Katke (PT)
